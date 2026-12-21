@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>도면 양식의 (ㄱ) 눈금, (ㄴ) 표제란, (ㄷ) 모서리 표시, (ㄹ) 좌측 구역 표시</title>
+<rect width="300" height="240" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M55 40 H285 V225 H55 Z" />
+<path d="M67 50 H273 V215 H67 Z" />
+<path d="M55 40 h12 l-12 12 Z" fill="#222"/>
+<path d="M285 40 h-12 l12 12 Z" fill="#222"/>
+<path d="M55 225 h12 l-12 -12 Z" fill="#222"/>
+<path d="M285 225 h-12 l12 -12 Z" fill="#222"/>
+<path d="M170 32 V50 M170 215 V232 M45 132 H67 M273 132 H295 M100 40 V50 M135 40 V50 M205 40 V50 M240 40 V50 M55 88 H67 M55 176 H67" />
+<path d="M146 40 V46" />
+<path d="M150 40 V46" />
+<path d="M154 40 V46" />
+<path d="M158 40 V46" />
+<path d="M162 40 V46" />
+<path d="M166 40 V46" />
+<path d="M170 40 V46" />
+<path d="M174 40 V46" />
+<path d="M178 40 V46" />
+<path d="M182 40 V46" />
+<path d="M186 40 V46" />
+<path d="M190 40 V46" />
+<path d="M194 40 V46" />
+<path d="M198 40 V46" />
+<text x="83" y="49" text-anchor="middle" fill="#222" stroke="none" font-size="9">1</text>
+<text x="140" y="49" text-anchor="middle" fill="#222" stroke="none" font-size="9">2</text>
+<text x="210" y="49" text-anchor="middle" fill="#222" stroke="none" font-size="9">3</text>
+<text x="256" y="49" text-anchor="middle" fill="#222" stroke="none" font-size="9">4</text>
+<text x="61" y="70" text-anchor="middle" fill="#222" stroke="none" font-size="9">A</text>
+<text x="61" y="112" text-anchor="middle" fill="#222" stroke="none" font-size="9">B</text>
+<text x="61" y="157" text-anchor="middle" fill="#222" stroke="none" font-size="9">C</text>
+<text x="61" y="198" text-anchor="middle" fill="#222" stroke="none" font-size="9">D</text>
+<path d="M145 34 Q170 24 195 34" />
+<text x="170" y="10" text-anchor="middle" fill="#222" stroke="none" font-size="13">(ㄱ)</text>
+<path d="M170 14 L170 26" />
+<path d="M170 29 L166 21 L174 21 Z" fill="#222" stroke="none"/>
+<path d="M185 180 H273 V215 H185 Z" />
+<path d="M185 192 H273 M185 203 H273 M205 180 V215 M240 180 V215" />
+<path d="M185 176 Q229 160 273 176" />
+<text x="232" y="140" text-anchor="middle" fill="#222" stroke="none" font-size="13">(ㄴ)</text>
+<path d="M222 146 L210 160" />
+<path d="M208 163 L204 155 L212 155 Z" fill="#222" stroke="none"/>
+<text x="25" y="30" text-anchor="middle" fill="#222" stroke="none" font-size="13">(ㄷ)</text>
+<path d="M34 32 L50 40" />
+<path d="M53 42 L45 38 L45 46 Z" fill="#222" stroke="none"/>
+<path d="M45 60 Q25 132 45 205" />
+<text x="12" y="137" text-anchor="middle" fill="#222" stroke="none" font-size="13">(ㄹ)</text>
+<path d="M26 132 L32 132" />
+<path d="M35 132 L27 128 L27 136 Z" fill="#222" stroke="none"/>
+</g>
+</svg>

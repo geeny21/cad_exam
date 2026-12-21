@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 215" width="330" height="215" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>다이오드 브리지와 제어입력 스위치 회로</title>
+<rect width="330" height="215" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="25" cy="20" r="3.5" fill="#fff"/>
+<path d="M29 20 L80 20" />
+<path d="M80 20 H87.0 L90.0 14 L96.0 26 L102.0 14 L108.0 26 L114.0 14 L120.0 26 L123.0 20 H130" />
+<path d="M130 20 L296 20" />
+<circle cx="300" cy="20" r="3.5" fill="#fff"/>
+<circle cx="25" cy="115" r="3.5" fill="#fff"/>
+<path d="M29 115 L296 115" />
+<circle cx="300" cy="115" r="3.5" fill="#fff"/>
+<path d="M210 20 L280 68 L210 115 L140 68 L210 20" />
+<g transform="translate(175,44) rotate(-34)"><path d="M-7 -7 L7 0 L-7 7 Z" fill="#222"/><path d="M7 -8 V8"/></g>
+<g transform="translate(245,44) rotate(34)"><path d="M-7 -7 L7 0 L-7 7 Z" fill="#222"/><path d="M7 -8 V8"/></g>
+<g transform="translate(175,92) rotate(34)"><path d="M-7 -7 L7 0 L-7 7 Z" fill="#222"/><path d="M7 -8 V8"/></g>
+<g transform="translate(245,92) rotate(-34)"><path d="M-7 -7 L7 0 L-7 7 Z" fill="#222"/><path d="M7 -8 V8"/></g>
+<path d="M140 68 L140 143" />
+<circle cx="140" cy="147" r="3.5" fill="#fff"/>
+<path d="M140 151 L140 195 L165 195" />
+<circle cx="169" cy="195" r="3.5" fill="#fff"/>
+<path d="M173 193 L200 178" />
+<circle cx="197" cy="195" r="3.5" fill="#fff"/>
+<path d="M201 195 L236 195" />
+<path d="M236 183 V207 M244 188 V202" />
+<path d="M244 195 L280 195 L280 151" />
+<circle cx="280" cy="147" r="3.5" fill="#fff"/>
+<path d="M280 143 L280 68" />
+<circle cx="210" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="210" cy="115" r="3" fill="#222" stroke="none"/>
+<circle cx="140" cy="68" r="3" fill="#222" stroke="none"/>
+<circle cx="280" cy="68" r="3" fill="#222" stroke="none"/>
+<path d="M25 32 L25 58" />
+<path d="M25 26 L21 34 L29 34 Z" fill="#222" stroke="none"/>
+<path d="M25 78 L25 103" />
+<path d="M25 109 L21 101 L29 101 Z" fill="#222" stroke="none"/>
+<path d="M300 32 L300 58" />
+<path d="M300 26 L296 34 L304 34 Z" fill="#222" stroke="none"/>
+<path d="M300 78 L300 103" />
+<path d="M300 109 L296 101 L304 101 Z" fill="#222" stroke="none"/>
+<text x="25" y="72" text-anchor="middle" fill="#222" stroke="none" font-size="12">입력</text>
+<text x="300" y="72" text-anchor="middle" fill="#222" stroke="none" font-size="12">출력</text>
+<text x="12" y="24" text-anchor="middle" fill="#222" stroke="none" font-size="12">1</text>
+<text x="12" y="119" text-anchor="middle" fill="#222" stroke="none" font-size="12">2</text>
+<text x="313" y="24" text-anchor="middle" fill="#222" stroke="none" font-size="12">3</text>
+<text x="313" y="119" text-anchor="middle" fill="#222" stroke="none" font-size="12">4</text>
+<text x="188" y="58" text-anchor="middle" fill="#222" stroke="none" font-style="italic">D<tspan font-size="11" dy="4">1</tspan></text>
+<text x="232" y="58" text-anchor="middle" fill="#222" stroke="none" font-style="italic">D<tspan font-size="11" dy="4">2</tspan></text>
+<text x="188" y="85" text-anchor="middle" fill="#222" stroke="none" font-style="italic">D<tspan font-size="11" dy="4">3</tspan></text>
+<text x="232" y="85" text-anchor="middle" fill="#222" stroke="none" font-style="italic">D<tspan font-size="11" dy="4">4</tspan></text>
+<path d="M190 142 H198 V128 H206 V142 H214 V128 H222 V142 H230" />
+<text x="210" y="160" text-anchor="middle" fill="#222" stroke="none" font-size="12">제어입력</text>
+<text x="127" y="151" text-anchor="middle" fill="#222" stroke="none" font-size="14">+</text>
+<text x="294" y="151" text-anchor="middle" fill="#222" stroke="none" font-size="14">−</text>
+<text x="185" y="211" text-anchor="middle" fill="#222" stroke="none" font-size="12">S</text>
+<text x="240" y="214" text-anchor="middle" fill="#222" stroke="none" font-size="12">E</text>
+</g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 298" width="260" height="298" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>(a) CR 고역통과 회로, (b) 주파수에 따른 출력 비와 차단주파수 fL</title>
+<rect width="260" height="298" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="130" y="14" text-anchor="middle" fill="#222" stroke="none">(a)</text>
+<path d="M40 36 L75 36" />
+<path d="M75 36 H91.0 M99.0 36 H115 M91.0 26 V46 M99.0 26 V46" />
+<path d="M115 36 L218 36" />
+<circle cx="222" cy="36" r="3.5" fill="#fff"/>
+<path d="M40 36 L40 68" />
+<circle cx="40" cy="83" r="15"/>
+<path d="M31 83 Q36 74 40 83 T49 83" />
+<path d="M40 98 L40 130 L218 130" />
+<circle cx="222" cy="130" r="3.5" fill="#fff"/>
+<path d="M170 36 V65.0 L176 68.0 L164 74.0 L176 80.0 L164 86.0 L176 92.0 L164 98.0 L170 101.0 V130" />
+<circle cx="170" cy="36" r="3" fill="#222" stroke="none"/>
+<circle cx="170" cy="130" r="3" fill="#222" stroke="none"/>
+<text x="95" y="60" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<text x="66" y="90" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">1</tspan></text>
+<text x="187" y="87" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R</text>
+<path d="M222 44 L218 52 L226 52 Z" fill="#222" stroke="none"/>
+<path d="M222 48 L222 118" />
+<path d="M222 122 L218 114 L226 114 Z" fill="#222" stroke="none"/>
+<text x="240" y="87" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">2</tspan></text>
+<text x="130" y="155" text-anchor="middle" fill="#222" stroke="none">(b)</text>
+<path d="M40 165 L40 262 L235 262" />
+<path d="M40 262 Q80 178 190 170" />
+<path d="M190 170 L235 170" />
+<path d="M40 170 H185 M40 191 H112 M112 191 V262" stroke-dasharray="4 4"/>
+<circle cx="112" cy="191" r="3" fill="#222" stroke="none"/>
+<text x="22" y="174" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">2</tspan></text>
+<text x="22" y="196" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">1</tspan></text>
+<text x="30" y="266" text-anchor="middle" fill="#222" stroke="none">0</text>
+<path d="M30 210 L26 218 L34 218 Z" fill="#222" stroke="none"/>
+<path d="M30 214 L30 245" />
+<path d="M112 191 L150 191" />
+<path d="M135 193 L131 201 L139 201 Z" fill="#222" stroke="none"/>
+<path d="M135 260 L131 252 L139 252 Z" fill="#222" stroke="none"/>
+<path d="M135 197 L135 210" />
+<path d="M135 245 L135 256" />
+<text x="135" y="223" text-anchor="middle" fill="#222" stroke="none" font-size="13">1</text>
+<path d="M126 228 L145 228" />
+<text x="135" y="242" text-anchor="middle" fill="#222" stroke="none" font-size="13">√2</text>
+<path d="M215 172 L211 180 L219 180 Z" fill="#222" stroke="none"/>
+<path d="M215 260 L211 252 L219 252 Z" fill="#222" stroke="none"/>
+<path d="M215 176 L215 256" />
+<text x="228" y="220" text-anchor="middle" fill="#222" stroke="none">1</text>
+<text x="112" y="278" text-anchor="middle" fill="#222" stroke="none" font-style="italic">f<tspan font-size="11" dy="4">L</tspan></text>
+<text x="175" y="293" text-anchor="middle" fill="#222" stroke="none" font-size="13">차단주파수</text>
+<path d="M185 270 L205 270" />
+<path d="M207 270 L199 266 L199 274 Z" fill="#222" stroke="none"/>
+<text x="220" y="274" text-anchor="middle" fill="#222" stroke="none" font-style="italic">f</text>
+</g>
+</svg>

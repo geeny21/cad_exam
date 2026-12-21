@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 162" width="330" height="162" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>연산증폭기와 3단 CR 회로로 된 이상형 발진회로</title>
+<rect width="330" height="162" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(0,12)">
+<path d="M40 47 L80 47" />
+<path d="M40 47 L40 12 L65 12" />
+<path d="M65 12 H67.0 L70.0 6 L76.0 18 L82.0 6 L88.0 18 L94.0 6 L100.0 18 L103.0 12 H105" />
+<path d="M105 12 L145 12 L145 62" />
+<path d="M80 32 V92 L130 62 Z" />
+<text x="90" y="52" text-anchor="middle" fill="#222" stroke="none">−</text>
+<text x="90" y="84" text-anchor="middle" fill="#222" stroke="none">+</text>
+<path d="M130 62 L170 62" />
+<path d="M170 62 H178.5 M186.5 62 H195 M178.5 52 V72 M186.5 52 V72" />
+<path d="M195 62 L205 62" />
+<path d="M205 62 H213.5 M221.5 62 H230 M213.5 52 V72 M221.5 52 V72" />
+<path d="M230 62 L240 62" />
+<path d="M240 62 H248.5 M256.5 62 H265 M248.5 52 V72 M256.5 52 V72" />
+<path d="M265 62 L292 62" />
+<circle cx="296" cy="62" r="3.5" fill="#fff"/>
+<path d="M195 62 V69.0 L201 72.0 L189 78.0 L201 84.0 L189 90.0 L201 96.0 L189 102.0 L195 105.0 V112" />
+<path d="M235 62 V69.0 L241 72.0 L229 78.0 L241 84.0 L229 90.0 L241 96.0 L229 102.0 L235 105.0 V112" />
+<path d="M272 62 V69.0 L278 72.0 L266 78.0 L278 84.0 L266 90.0 L278 96.0 L266 102.0 L272 105.0 V112" />
+<path d="M183 112 H207 M187 112 l-6 9 M195 112 l-6 9 M203 112 l-6 9" />
+<path d="M223 112 H247 M227 112 l-6 9 M235 112 l-6 9 M243 112 l-6 9" />
+<path d="M272 112 L272 138 L15 138 L15 47 L40 47" />
+<path d="M80 77 L55 77 L55 112" />
+<path d="M43 112 H67 M47 112 l-6 9 M55 112 l-6 9 M63 112 l-6 9" />
+<path d="M160 30 H285 V128 H160 Z" stroke-dasharray="4 3"/>
+<circle cx="40" cy="47" r="3" fill="#222" stroke="none"/>
+<circle cx="145" cy="62" r="3" fill="#222" stroke="none"/>
+<circle cx="195" cy="62" r="3" fill="#222" stroke="none"/>
+<circle cx="235" cy="62" r="3" fill="#222" stroke="none"/>
+<circle cx="272" cy="62" r="3" fill="#222" stroke="none"/>
+<text x="50" y="64" text-anchor="middle" fill="#222" stroke="none" font-size="11">0[V]</text>
+<text x="52" y="12" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">f</tspan></text>
+<text x="182" y="46" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4">1</tspan></text>
+<text x="217" y="46" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4">2</tspan></text>
+<text x="252" y="46" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4">3</tspan></text>
+<text x="180" y="92" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">1</tspan></text>
+<text x="220" y="92" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">2</tspan></text>
+<text x="257" y="92" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">3</tspan></text>
+<text x="312" y="66" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">o</tspan></text>
+</g>
+</g>
+</svg>
