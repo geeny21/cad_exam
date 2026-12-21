@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>베어링·축·기어가 조립된 상태의 단면도(품번 표시)</title>
+<rect width="260" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 30 H180 V105 H70 Z" />
+<path d="M30 40 H55 V120 H30 Z" />
+<path d="M195 30 H217 V125 H195 Z" />
+<path d="M20 70 H235 V84 H20 Z" />
+<path d="M85 62 H103 V92 H85 Z" />
+<path d="M148 62 H166 V92 H148 Z" />
+<path d="M60 130 H200 V142 H60 Z" />
+<path d="M105 105 V130 M150 105 V130" />
+<path d="M8 77 H248" />
+<path d="M45 40 V15 H52 M125 30 V15 M160 30 V15 M206 30 V15" />
+<circle cx="45" cy="10" r="6"/>
+<circle cx="125" cy="10" r="6"/>
+<circle cx="160" cy="10" r="6"/>
+<circle cx="206" cy="10" r="6"/>
+<text x="45" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="9">4</text>
+<text x="125" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="9">1</text>
+<text x="160" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="9">2</text>
+<text x="206" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="9">3</text>
+</g>
+</svg>

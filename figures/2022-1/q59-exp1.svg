@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 118" width="290" height="118" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>X, Y가 모두 1일 때만 F가 1이 되는 동작파형</title>
+<rect width="290" height="118" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="10" y="28" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">X</text>
+<path d="M30 34 H130 V12 H230 V34 H280" />
+<text x="55" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="105" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="155" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">1</text>
+<text x="205" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">1</text>
+<text x="255" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="10" y="66" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">Y</text>
+<path d="M30 72 H80 V50 H130 V72 H180 V50 H230 V72 H280" />
+<text x="55" y="66" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="105" y="66" text-anchor="middle" fill="#222" stroke="none" font-size="13">1</text>
+<text x="155" y="66" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="205" y="66" text-anchor="middle" fill="#222" stroke="none" font-size="13">1</text>
+<text x="255" y="66" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="10" y="104" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">F</text>
+<path d="M30 110 H180 V88 H230 V110 H280" />
+<text x="55" y="104" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="105" y="104" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="155" y="104" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+<text x="205" y="104" text-anchor="middle" fill="#222" stroke="none" font-size="13">1</text>
+<text x="255" y="104" text-anchor="middle" fill="#222" stroke="none" font-size="13">0</text>
+</g>
+</svg>

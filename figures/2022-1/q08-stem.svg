@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 138" width="290" height="138" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>10[V] 전원과 75[Ω] 전원저항, 가변 부하저항 RL이 연결된 회로</title>
+<rect width="290" height="138" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(0,6)">
+<path d="M50 20 L90 20" />
+<path d="M90 20 H102.0 L105.0 14 L111.0 26 L117.0 14 L123.0 26 L129.0 14 L135.0 26 L138.0 20 H150" />
+<path d="M150 20 L186 20" />
+<circle cx="190" cy="20" r="3.5" fill="#fff"/>
+<path d="M194 20 L240 20 L240 40" />
+<path d="M240 40 V52.0 L246 55.0 L234 61.0 L246 67.0 L234 73.0 L246 79.0 L234 85.0 L240 88.0 V100" />
+<path d="M240 100 L240 122" />
+<circle cx="190" cy="122" r="3.5" fill="#fff"/>
+<path d="M186 122 L50 122" />
+<path d="M194 122 L240 122" />
+<path d="M50 20 L50 56" />
+<path d="M38 56 H62 M44 63 H56 M38 70 H62 M44 77 H56" />
+<path d="M50 77 L50 122" />
+<circle cx="240" cy="100" r="3" fill="#222" stroke="none"/>
+<path d="M240 100 L276 100 L276 70 L252 70" />
+<path d="M248 70 L256 66 L256 74 Z" fill="#222" stroke="none"/>
+<text x="120" y="11" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">S</tspan></text>
+<text x="120" y="44" text-anchor="middle" fill="#222" stroke="none" font-size="12">75[Ω]</text>
+<text x="190" y="12" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">A</text>
+<text x="190" y="115" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">B</text>
+<text x="34" y="50" text-anchor="middle" fill="#222" stroke="none">+</text>
+<text x="34" y="90" text-anchor="middle" fill="#222" stroke="none">−</text>
+<text x="76" y="62" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">S</tspan></text>
+<text x="84" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="12">10[V]</text>
+<text x="220" y="76" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">L</tspan></text>
+</g>
+</g>
+</svg>
