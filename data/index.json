@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "categories": {"elec": "전기전자공학", "com": "전자계산기 일반", "cad": "전자제도(CAD) 이론"},
+  "mockExam": {"elec": 16, "com": 12, "cad": 32},
+  "exams": ["2013-2"]
+}
