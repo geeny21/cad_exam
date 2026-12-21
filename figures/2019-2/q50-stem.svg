@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>방향이 반대인 두 삼각형이 겹쳐진 2단자 기호</title>
+<rect width="160" height="70" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 35 L55 35" />
+<path d="M105 35 L152 35" />
+<path d="M55 8 V62 M105 8 V62" />
+<path d="M55 10 L105 22 L55 34 Z" fill="#222"/>
+<path d="M105 36 L55 48 L105 60 Z" fill="#222"/>
+</g>
+</svg>

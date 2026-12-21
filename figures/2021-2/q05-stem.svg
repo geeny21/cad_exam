@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>C, X-TAL, 부품 A로 된 수정발진 기본회로</title>
+<rect width="240" height="150" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 130 L30 20 L90 20" />
+<path d="M90 20 H101.0 M109.0 20 H120 M101.0 10 V30 M109.0 10 V30" />
+<text x="105" y="45" text-anchor="middle" fill="#222" stroke="none">C</text>
+<path d="M120 20 L195 20" />
+<circle cx="199" cy="20" r="3.5" fill="#fff"/>
+<path d="M30 90 L62 90" />
+<path d="M62 65 H112 V115 H62 Z" />
+<text x="87" y="95" text-anchor="middle" fill="#222" stroke="none">A</text>
+<path d="M112 90 L195 90" />
+<circle cx="199" cy="90" r="3.5" fill="#fff"/>
+<path d="M160 20 L160 40" />
+<path d="M148 40 H172 M148 70 H172" />
+<path d="M146 47 H174 V63 H146 Z" fill="#222"/>
+<path d="M160 70 L160 90" />
+<circle cx="160" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="160" cy="90" r="3" fill="#222" stroke="none"/>
+<path d="M18 130 H42 M22 130 l-6 9 M30 130 l-6 9 M38 130 l-6 9" />
+<text x="205" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="13">X-TAL</text>
+</g>
+</svg>

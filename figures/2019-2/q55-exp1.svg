@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 90" width="170" height="90" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>9핀 직렬 포트 커넥터</title>
+<rect width="170" height="90" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 10 H160 V80 H10 Z" />
+<path d="M42 28 H128 L118 64 H52 Z" />
+<circle cx="26" cy="46" r="9"/>
+<circle cx="144" cy="46" r="9"/>
+<circle cx="58" cy="39" r="2.5"/>
+<circle cx="71" cy="39" r="2.5"/>
+<circle cx="84" cy="39" r="2.5"/>
+<circle cx="97" cy="39" r="2.5"/>
+<circle cx="110" cy="39" r="2.5"/>
+<circle cx="64" cy="53" r="2.5"/>
+<circle cx="77" cy="53" r="2.5"/>
+<circle cx="90" cy="53" r="2.5"/>
+<circle cx="103" cy="53" r="2.5"/>
+</g>
+</svg>

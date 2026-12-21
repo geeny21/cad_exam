@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 240" width="365" height="240" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>중심마크, 윤곽선, 도면의 구역, 비교 눈금, 표제란, 재단마크를 표시한 도면 양식</title>
+<rect width="365" height="240" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 15 H305 V225 H15 Z" />
+<path d="M30 30 H290 V210 H30 Z" />
+<text x="46.25" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="10">1</text>
+<text x="46.25" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="10">1</text>
+<text x="78.75" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="10">2</text>
+<text x="78.75" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="10">2</text>
+<text x="111.25" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="10">3</text>
+<text x="111.25" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="10">3</text>
+<text x="143.75" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="10">4</text>
+<text x="143.75" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="10">4</text>
+<text x="176.25" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="10">5</text>
+<text x="176.25" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="10">5</text>
+<text x="208.75" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="10">6</text>
+<text x="208.75" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="10">6</text>
+<text x="241.25" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="10">7</text>
+<text x="241.25" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="10">7</text>
+<text x="273.75" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="10">8</text>
+<text x="273.75" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="10">8</text>
+<text x="22" y="49.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">A</text>
+<text x="297" y="49.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">A</text>
+<text x="22" y="79.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">B</text>
+<text x="297" y="79.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">B</text>
+<text x="22" y="109.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">C</text>
+<text x="297" y="109.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">C</text>
+<text x="22" y="139.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">D</text>
+<text x="297" y="139.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">D</text>
+<text x="22" y="169.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">E</text>
+<text x="297" y="169.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">E</text>
+<text x="22" y="199.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">F</text>
+<text x="297" y="199.0" text-anchor="middle" fill="#222" stroke="none" font-size="10">F</text>
+<path d="M160 15 V40 M160 200 V225 M15 120 H40 M280 120 H305" />
+<path d="M205 170 H275 V206 H205 Z" />
+<path d="M205 182 H275 M205 194 H275 M235 170 V206" />
+<text x="120" y="70" text-anchor="middle" fill="#222" stroke="none" font-size="11">중심마크</text>
+<path d="M120 58 L155 34 M105 75 L40 118" />
+<text x="245" y="70" text-anchor="middle" fill="#222" stroke="none" font-size="11">윤곽선</text>
+<path d="M262 60 L288 40" />
+<text x="90" y="150" text-anchor="middle" fill="#222" stroke="none" font-size="11">도면의 구역</text>
+<path d="M90 155 V205" />
+<text x="185" y="130" text-anchor="middle" fill="#222" stroke="none" font-size="11">비교 눈금</text>
+<path d="M180 135 L165 198" />
+<path d="M130 200 H190 M130 200 V206 M145 200 V206 M175 200 V206 M190 200 V206" />
+<text x="245" y="155" text-anchor="middle" fill="#222" stroke="none" font-size="11">표제란</text>
+<path d="M15 15 H35 M15 15 V35 M305 15 H285 M305 15 V35 M15 225 H35 M15 225 V205 M305 225 H285 M305 225 V205" />
+<text x="330" y="205" text-anchor="middle" fill="#222" stroke="none" font-size="11">재단마크</text>
+<path d="M318 210 L300 222" />
+</g>
+</svg>

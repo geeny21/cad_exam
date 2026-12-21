@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 196" width="260" height="196" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>조건식이 참인 동안 실행문을 반복하는 순서도</title>
+<rect width="260" height="196" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120 4 L120 40" />
+<path d="M120 40 L116 32 L124 32 Z" fill="#222" stroke="none"/>
+<path d="M30 190 L30 20 L116 20" />
+<path d="M116 20 L108 16 L108 24 Z" fill="#222" stroke="none"/>
+<path d="M120 40 L170 64 L120 88 L70 64 Z" />
+<text x="120" y="69" text-anchor="middle" fill="#222" stroke="none" font-size="13">조건식</text>
+<text x="180" y="56" text-anchor="middle" fill="#222" stroke="none" font-size="12">F</text>
+<path d="M170 64 L220 64 L220 134" />
+<path d="M220 134 L216 126 L224 126 Z" fill="#222" stroke="none"/>
+<text x="220" y="152" text-anchor="middle" fill="#222" stroke="none" font-size="13">다음 문</text>
+<text x="130" y="104" text-anchor="middle" fill="#222" stroke="none" font-size="12">T</text>
+<path d="M120 88 L120 128" />
+<path d="M120 128 L116 120 L124 120 Z" fill="#222" stroke="none"/>
+<path d="M72 130 H168 V162 H72 Z" />
+<text x="120.0" y="150.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">실행문</text>
+<path d="M120 162 L120 190" />
+</g>
+</svg>

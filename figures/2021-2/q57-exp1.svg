@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 172" width="210" height="172" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>I1은 5[A], I2는 2[A]</title>
+<rect width="210" height="172" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="82" y="19" text-anchor="middle" fill="#222" stroke="none" font-size="13">I₁=</text>
+<text x="82" y="77" text-anchor="middle" fill="#222" stroke="none" font-size="13">I₂=</text>
+<path d="M60 34 L76 34" />
+<path d="M78 34 L70 30 L70 38 Z" fill="#222" stroke="none"/>
+<path d="M76 34 H98.0 L101.0 28 L107.0 40 L113.0 28 L119.0 40 L125.0 28 L131.0 40 L134.0 34 H156" />
+<path d="M60 92 L76 92" />
+<path d="M78 92 L70 88 L70 96 Z" fill="#222" stroke="none"/>
+<path d="M76 92 H98.0 L101.0 86 L107.0 98 L113.0 86 L119.0 98 L125.0 86 L131.0 98 L134.0 92 H156" />
+<path d="M60 34 L60 92" />
+<path d="M156 34 L156 92" />
+<circle cx="60" cy="34" r="3" fill="#222" stroke="none"/>
+<circle cx="60" cy="92" r="3" fill="#222" stroke="none"/>
+<circle cx="156" cy="34" r="3" fill="#222" stroke="none"/>
+<circle cx="156" cy="92" r="3" fill="#222" stroke="none"/>
+<circle cx="60" cy="63" r="3" fill="#222" stroke="none"/>
+<circle cx="156" cy="63" r="3" fill="#222" stroke="none"/>
+<circle cx="30" cy="63" r="3" fill="#222" stroke="none"/>
+<circle cx="186" cy="63" r="3" fill="#222" stroke="none"/>
+<path d="M30 63 L60 63" />
+<path d="M156 63 L186 63" />
+<path d="M30 63 L30 140 L104 140" />
+<path d="M30 100 L26 108 L34 108 Z" fill="#222" stroke="none"/>
+<path d="M110 140 L186 140 L186 63" />
+<path d="M104 128 V152 M110 133 V147" />
+<text x="140" y="52" text-anchor="middle" fill="#222" stroke="none" font-size="12">2[Ω]</text>
+<text x="140" y="110" text-anchor="middle" fill="#222" stroke="none" font-size="12">5[Ω]</text>
+<text x="56" y="122" text-anchor="middle" fill="#222" stroke="none" font-size="12">I=7[A]</text>
+<text x="148" y="164" text-anchor="middle" fill="#222" stroke="none" font-size="12">V=10[V]</text>
+<text x="108" y="19" text-anchor="middle" fill="#222" stroke="none" font-size="13">5[A]</text>
+<text x="108" y="77" text-anchor="middle" fill="#222" stroke="none" font-size="13">2[A]</text>
+</g>
+</svg>
