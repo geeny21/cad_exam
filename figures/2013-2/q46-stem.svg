@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 70" width="240" height="70" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>제너 다이오드 기호</title>
+<rect width="240" height="70" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 35 L110 35" />
+<path d="M110 23 L130 35 L110 47 Z" />
+<path d="M140 13 L130 23 V47 L120 57" />
+<path d="M130 35 L220 35" />
+</g>
+</svg>
