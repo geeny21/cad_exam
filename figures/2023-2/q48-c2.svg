@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>면으로 덮어 표현한 자동차 외형</title>
+<rect width="200" height="100" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 75 C20 45 60 40 80 20 C110 5 160 20 190 55 L190 80 H10 Z" style="fill:#bbb"/>
+<circle cx="48" cy="80" r="15"/>
+<circle cx="155" cy="80" r="15"/>
+<path d="M80 22 C90 40 130 45 150 30 M30 60 C80 55 140 60 185 60" />
+</g>
+</svg>

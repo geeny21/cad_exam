@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 204" width="340" height="204" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>4비트 가중저항 방식 연산증폭기 회로</title>
+<rect width="340" height="204" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="22" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">+V</text>
+<circle cx="22" cy="28" r="3.5" fill="#fff"/>
+<path d="M22 32 L22 148" />
+<path d="M38 28 L38 190" />
+<path d="M28 190 L48 190" />
+<path d="M32 195 L44 195" />
+<path d="M36 200 L40 200" />
+<circle cx="56" cy="28" r="3.5" fill="#fff"/>
+<path d="M38 28 L52 28" />
+<circle cx="56" cy="42" r="3.5" fill="#fff"/>
+<path d="M22 42 L52 42" />
+<circle cx="88" cy="35" r="3.5" fill="#fff"/>
+<path d="M60 40 L84 35" />
+<path d="M62 40 L70 36 L70 44 Z" fill="#222" stroke="none"/>
+<path d="M92 35 H98.0 L101.0 29 L107.0 41 L113.0 29 L119.0 41 L125.0 29 L131.0 41 L134.0 35 H140" />
+<path d="M140 35 L152 35" />
+<text x="88" y="51" text-anchor="middle" fill="#222" stroke="none" font-size="12">2</text>
+<text x="94" y="45" text-anchor="middle" fill="#222" stroke="none" font-size="8">0</text>
+<text x="116" y="26" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">8R</text>
+<circle cx="22" cy="42" r="3" fill="#222" stroke="none"/>
+<circle cx="56" cy="84" r="3.5" fill="#fff"/>
+<path d="M22 84 L52 84" />
+<circle cx="88" cy="77" r="3.5" fill="#fff"/>
+<path d="M60 82 L84 77" />
+<path d="M62 82 L70 78 L70 86 Z" fill="#222" stroke="none"/>
+<path d="M92 77 H98.0 L101.0 71 L107.0 83 L113.0 71 L119.0 83 L125.0 71 L131.0 83 L134.0 77 H140" />
+<path d="M140 77 L152 77" />
+<text x="88" y="93" text-anchor="middle" fill="#222" stroke="none" font-size="12">2</text>
+<text x="94" y="87" text-anchor="middle" fill="#222" stroke="none" font-size="8">1</text>
+<text x="116" y="68" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">4R</text>
+<circle cx="56" cy="70" r="3.5" fill="#fff"/>
+<path d="M38 70 L52 70" />
+<circle cx="22" cy="84" r="3" fill="#222" stroke="none"/>
+<circle cx="56" cy="126" r="3.5" fill="#fff"/>
+<path d="M22 126 L52 126" />
+<circle cx="88" cy="119" r="3.5" fill="#fff"/>
+<path d="M60 124 L84 119" />
+<path d="M62 124 L70 120 L70 128 Z" fill="#222" stroke="none"/>
+<path d="M92 119 H98.0 L101.0 113 L107.0 125 L113.0 113 L119.0 125 L125.0 113 L131.0 125 L134.0 119 H140" />
+<path d="M140 119 L152 119" />
+<text x="88" y="135" text-anchor="middle" fill="#222" stroke="none" font-size="12">2</text>
+<text x="94" y="129" text-anchor="middle" fill="#222" stroke="none" font-size="8">2</text>
+<text x="116" y="110" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">2R</text>
+<circle cx="56" cy="112" r="3.5" fill="#fff"/>
+<path d="M38 112 L52 112" />
+<circle cx="22" cy="126" r="3" fill="#222" stroke="none"/>
+<circle cx="56" cy="168" r="3.5" fill="#fff"/>
+<path d="M38 168 L52 168" />
+<circle cx="88" cy="161" r="3.5" fill="#fff"/>
+<path d="M60 166 L84 161" />
+<path d="M62 166 L70 162 L70 170 Z" fill="#222" stroke="none"/>
+<path d="M92 161 H98.0 L101.0 155 L107.0 167 L113.0 155 L119.0 167 L125.0 155 L131.0 167 L134.0 161 H140" />
+<path d="M140 161 L152 161" />
+<text x="88" y="177" text-anchor="middle" fill="#222" stroke="none" font-size="12">2</text>
+<text x="94" y="171" text-anchor="middle" fill="#222" stroke="none" font-size="8">3</text>
+<text x="116" y="152" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">R</text>
+<circle cx="56" cy="154" r="3.5" fill="#fff"/>
+<path d="M38 154 L52 154" />
+<path d="M152 35 L152 161" />
+<circle cx="152" cy="77" r="3" fill="#222" stroke="none"/>
+<circle cx="152" cy="98" r="3" fill="#222" stroke="none"/>
+<circle cx="152" cy="119" r="3" fill="#222" stroke="none"/>
+<path d="M152 98 L220 98" />
+<circle cx="196" cy="98" r="3" fill="#222" stroke="none"/>
+<path d="M220 84 L262 110 L220 136 Z" />
+<text x="228" y="102" text-anchor="middle" fill="#222" stroke="none" font-size="13">−</text>
+<text x="228" y="126" text-anchor="middle" fill="#222" stroke="none" font-size="13">+</text>
+<path d="M220 122 L196 122 L196 156" />
+<path d="M186 156 L206 156" />
+<path d="M190 161 L202 161" />
+<path d="M194 166 L198 166" />
+<path d="M196 98 L196 74 L212 74" />
+<path d="M212 74 H218.0 L221.0 68 L227.0 80 L233.0 68 L239.0 80 L245.0 68 L251.0 80 L254.0 74 H260" />
+<path d="M260 74 L280 74 L280 110" />
+<path d="M262 110 L296 110" />
+<circle cx="280" cy="110" r="3" fill="#222" stroke="none"/>
+<circle cx="300" cy="110" r="3.5" fill="#fff"/>
+<text x="236" y="58" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">f</tspan></text>
+<text x="322" y="114" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">out</tspan></text>
+</g>
+</svg>
