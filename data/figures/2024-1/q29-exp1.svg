@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="300" height="280" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>삽입실장(IMT)과 표면실장(SMT)의 단면</title>
+<rect width="300" height="280" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M36 18 H86 V92 H36 Z" fill="#ccc" stroke="#222"/>
+<text x="61" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="12">25[V]</text>
+<text x="61" y="52" text-anchor="middle" fill="#222" stroke="none" font-size="12">100[°F]</text>
+<text x="61" y="68" text-anchor="middle" fill="#222" stroke="none" font-size="12">100[°C]</text>
+<path d="M20 92 H280 V100 H20 Z" />
+<path d="M20 100 H280 V110 H20 Z" fill="#bbb" stroke="#222"/>
+<path d="M20 110 H280 V118 H20 Z" />
+<path d="M116 46 H206 V76 H116 Z" />
+<path d="M104 92 L104 61 L116 61" />
+<path d="M206 61 L218 61 L218 92" />
+<path d="M138 46 L138 76" />
+<path d="M152 46 L152 76" />
+<path d="M176 46 L176 76" />
+<path d="M234 8 H254 V80 H234 Z" fill="#444" stroke="#222"/>
+<path d="M244 80 L244 92" />
+<path d="M244 8 L244 2 L268 2 L268 92" />
+<path d="M50 118 L50 132" />
+<path d="M70 118 L70 132" />
+<path d="M110 118 L110 132" />
+<path d="M214 118 L214 132" />
+<path d="M248 118 L248 132" />
+<path d="M266 118 L266 132" />
+<text x="150" y="150" text-anchor="middle" fill="#222" stroke="none" font-size="12">[IMT 실장]</text>
+<path d="M60 196 V176 H74 L80 170 H114 L120 176 H134 V196" fill="#eee" stroke="#222"/>
+<path d="M84 178 H110 V188 H84 Z" />
+<path d="M188 182 H244 V196 H188 Z" fill="#bbb" stroke="#222"/>
+<path d="M20 196 H280 V204 H20 Z" />
+<path d="M20 204 H280 V214 H20 Z" fill="#bbb" stroke="#222"/>
+<path d="M20 214 H280 V222 H20 Z" />
+<path d="M70 222 H114 V252 H70 Z" fill="#444" stroke="#222"/>
+<path d="M180 222 V238 H194 L200 244 H234 L240 238 H254 V222" fill="#eee" stroke="#222"/>
+<path d="M204 226 H230 V236 H204 Z" />
+<text x="150" y="272" text-anchor="middle" fill="#222" stroke="none" font-size="12">[SMT 실장]</text>
+</g>
+</svg>

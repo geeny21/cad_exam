@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 262" width="540" height="262" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>문손잡이 부품의 분해 순서를 설명한 설명도</title>
+<rect width="540" height="262" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(50,0)">
+<path d="M96 18 L372 184" stroke-dasharray="10 4 2 4"/>
+<circle cx="140" cy="46" r="24"/>
+<circle cx="178" cy="68" r="30"/>
+<circle cx="178" cy="68" r="16"/>
+<path d="M196 54 L232 76 L214 104 L178 90" />
+<circle cx="262" cy="112" r="24"/>
+<circle cx="262" cy="112" r="12"/>
+<circle cx="318" cy="146" r="28"/>
+<circle cx="318" cy="146" r="16"/>
+<circle cx="356" cy="172" r="20"/>
+<path d="M108 100 h22 v44 h-22 Z M130 108 h16 v28 h-16" />
+<path d="M178 150 h24 v50 h-24 Z M208 160 h14 v56 h-14 Z" />
+<text x="72" y="46" text-anchor="end" fill="#222" stroke="none" font-size="11">바깥 손잡이</text>
+<path d="M76 42 L116 44" />
+<text x="72" y="66" text-anchor="end" fill="#222" stroke="none" font-size="11">바깥 둥근 좌판(나사식)</text>
+<path d="M76 62 L150 70" />
+<text x="72" y="108" text-anchor="end" fill="#222" stroke="none" font-size="11">래치판 면판</text>
+<path d="M76 104 L108 106" />
+<text x="72" y="126" text-anchor="end" fill="#222" stroke="none" font-size="11">래치 머리</text>
+<path d="M76 122 L130 122" />
+<text x="72" y="162" text-anchor="end" fill="#222" stroke="none" font-size="11">래치 부착 나사</text>
+<text x="72" y="176" text-anchor="end" fill="#222" stroke="none" font-size="11">(2-M3 5×20)</text>
+<path d="M76 158 L100 142" />
+<text x="268" y="26" text-anchor="start" fill="#222" stroke="none" font-size="11">손잡이 분해 구멍</text>
+<path d="M264 24 L214 62" />
+<text x="268" y="42" text-anchor="start" fill="#222" stroke="none" font-size="11">손잡이 고정 축</text>
+<path d="M264 40 L220 70" />
+<text x="268" y="58" text-anchor="start" fill="#222" stroke="none" font-size="11">잠금 버튼</text>
+<path d="M264 56 L224 80" />
+<text x="330" y="80" text-anchor="start" fill="#222" stroke="none" font-size="11">안쪽 부착 좌판</text>
+<path d="M326 78 L276 96" />
+<text x="330" y="98" text-anchor="start" fill="#222" stroke="none" font-size="11">로크 부착 나사</text>
+<text x="330" y="112" text-anchor="start" fill="#222" stroke="none" font-size="11">(2-M4 5×20)</text>
+<path d="M326 96 L290 126" />
+<text x="384" y="140" text-anchor="start" fill="#222" stroke="none" font-size="11">안쪽 둥근 좌판</text>
+<path d="M380 136 L346 140" />
+<text x="390" y="172" text-anchor="start" fill="#222" stroke="none" font-size="11">안쪽 손잡이</text>
+<path d="M386 168 L376 172" />
+<text x="150" y="226" text-anchor="end" fill="#222" stroke="none" font-size="11">받이판 상자</text>
+<path d="M154 222 L182 198" />
+<text x="150" y="250" text-anchor="end" fill="#222" stroke="none" font-size="11">받이판</text>
+<path d="M154 246 L208 214" />
+<text x="244" y="238" text-anchor="start" fill="#222" stroke="none" font-size="11">받이판 부착 나사</text>
+<text x="244" y="252" text-anchor="start" fill="#222" stroke="none" font-size="11">(2-M3 5×20)</text>
+<path d="M240 234 L226 206" />
+</g>
+</g>
+</svg>

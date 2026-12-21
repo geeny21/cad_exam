@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 130" width="530" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>AND, OR, NOT의 스위치 회로</title>
+<rect width="530" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 60 L16 34" />
+<path d="M16 70 L16 100 L130 100 L130 66" />
+<path d="M6 60 L26 60" />
+<path d="M11 70 L21 70" />
+<circle cx="130" cy="56" r="10" fill="none" stroke="#222"/>
+<path d="M123 49 L137 63 M137 49 L123 63" />
+<path d="M130 46 L130 34" />
+<text x="148" y="40" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">F</text>
+<path d="M16 34 L34 34" />
+<circle cx="38" cy="34" r="3.5" fill="#fff"/>
+<circle cx="64" cy="34" r="3.5" fill="#fff"/>
+<path d="M41 32 L60 22" />
+<text x="51" y="18" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">A</text>
+<path d="M68 34 L80 34" />
+<circle cx="84" cy="34" r="3.5" fill="#fff"/>
+<circle cx="110" cy="34" r="3.5" fill="#fff"/>
+<path d="M87 32 L106 22" />
+<text x="97" y="18" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">B</text>
+<path d="M114 34 L130 34" />
+<text x="73" y="122" text-anchor="middle" fill="#222" stroke="none" font-size="12">[AND]</text>
+<path d="M196 60 L196 34" />
+<path d="M196 70 L196 100 L310 100 L310 66" />
+<path d="M186 60 L206 60" />
+<path d="M191 70 L201 70" />
+<circle cx="310" cy="56" r="10" fill="none" stroke="#222"/>
+<path d="M303 49 L317 63 M317 49 L303 63" />
+<path d="M310 46 L310 34" />
+<text x="328" y="40" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">Y</text>
+<path d="M196 34 L220 34" />
+<path d="M220 24 L220 50" />
+<path d="M276 24 L276 50" />
+<path d="M276 34 L310 34" />
+<path d="M220 24 L232 24" />
+<circle cx="236" cy="24" r="3.5" fill="#fff"/>
+<circle cx="262" cy="24" r="3.5" fill="#fff"/>
+<path d="M239 22 L258 12" />
+<text x="249" y="8" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">A</text>
+<path d="M266 24 L276 24" />
+<path d="M220 50 L232 50" />
+<circle cx="236" cy="50" r="3.5" fill="#fff"/>
+<circle cx="262" cy="50" r="3.5" fill="#fff"/>
+<path d="M239 48 L258 38" />
+<text x="249" y="34" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">B</text>
+<path d="M266 50 L276 50" />
+<text x="253" y="122" text-anchor="middle" fill="#222" stroke="none" font-size="12">[OR]</text>
+<path d="M376 60 L376 34" />
+<path d="M376 70 L376 100 L490 100 L490 66" />
+<path d="M366 60 L386 60" />
+<path d="M371 70 L381 70" />
+<circle cx="490" cy="56" r="10" fill="none" stroke="#222"/>
+<path d="M483 49 L497 63 M497 49 L483 63" />
+<path d="M490 46 L490 34" />
+<text x="508" y="40" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">F</text>
+<path d="M376 34 L414 34" />
+<circle cx="418" cy="34" r="3.5" fill="#fff"/>
+<circle cx="444" cy="34" r="3.5" fill="#fff"/>
+<path d="M421 34 L441 34" />
+<path d="M431 34 L431 14" />
+<path d="M424 50 L438 50" />
+<text x="446" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">A</text>
+<path d="M448 34 L490 34" />
+<text x="433" y="122" text-anchor="middle" fill="#222" stroke="none" font-size="12">[NOT]</text>
+</g>
+</svg>

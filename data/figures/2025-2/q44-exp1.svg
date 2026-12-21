@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 250" width="348" height="250" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>용도에 따른 선의 종류 A~K</title>
+<rect width="348" height="250" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="10" y="20" text-anchor="start" fill="#222" stroke="none" font-size="12">A 굵은 실선</text>
+<path d="M240 16 H336" fill="none" stroke="#222" stroke-width="3"/>
+<text x="10" y="44" text-anchor="start" fill="#222" stroke="none" font-size="12">B 가는 실선</text>
+<path d="M240 40 H336" fill="none" stroke="#222" stroke-width="1"/>
+<text x="10" y="68" text-anchor="start" fill="#222" stroke="none" font-size="12">C 프리핸드의 가는 실선</text>
+<path d="M240 64 q6 -7 12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0" />
+<text x="10" y="92" text-anchor="start" fill="#222" stroke="none" font-size="12">D 가는 지그재그선</text>
+<path d="M240 88 H260 l4 -7 l6 14 l4 -7 H290 l4 -7 l6 14 l4 -7 H336" />
+<text x="10" y="116" text-anchor="start" fill="#222" stroke="none" font-size="12">E 굵은 파선</text>
+<path d="M240 112 H336" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="10" y="140" text-anchor="start" fill="#222" stroke="none" font-size="12">F 가는 파선</text>
+<path d="M240 136 H336" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="10" y="164" text-anchor="start" fill="#222" stroke="none" font-size="12">G 가는 1점 쇄선</text>
+<path d="M240 160 H336" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="14 4 2 4"/>
+<text x="10" y="188" text-anchor="start" fill="#222" stroke="none" font-size="12">H 끝과 꺾인 부분을 굵게 한 1점 쇄선</text>
+<path d="M240 191 H270 V177 H336" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="14 4 2 4"/>
+<path d="M240 191 H254 M262 191 H270 V183 M270 177 H278 M322 177 H336" fill="none" stroke="#222" stroke-width="3"/>
+<text x="10" y="212" text-anchor="start" fill="#222" stroke="none" font-size="12">J 굵은 1점 쇄선</text>
+<path d="M240 208 H336" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="14 4 2 4"/>
+<text x="10" y="236" text-anchor="start" fill="#222" stroke="none" font-size="12">K 가는 2점 쇄선</text>
+<path d="M240 232 H336" fill="none" stroke="#222" stroke-width="1" stroke-dasharray="14 4 2 4 2 4"/>
+</g>
+</svg>

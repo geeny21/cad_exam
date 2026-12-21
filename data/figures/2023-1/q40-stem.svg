@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 276" width="280" height="276" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>콘덴서 ㉠과 코일의 병렬 공진회로, 트랜지스터 ㉡, 저항 ㉢으로 된 회로</title>
+<rect width="280" height="276" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="150" cy="12" r="3.5" fill="#fff"/>
+<text x="184" y="17" text-anchor="middle" fill="#222" stroke="none" font-size="13">+Vcc</text>
+<path d="M150 16 L150 34" />
+<circle cx="150" cy="34" r="3" fill="#222" stroke="none"/>
+<path d="M110 34 L190 34" />
+<path d="M110 34 L110 62" />
+<path d="M100 62 H120 M100 70 H120" />
+<path d="M110 70 L110 106" />
+<path d="M190 34 L190 50" />
+<path d="M190 50 c14 0 14 10 0 10 c14 0 14 10 0 10 c14 0 14 10 0 10" />
+<path d="M190 80 L190 106" />
+<path d="M110 106 L190 106" />
+<circle cx="150" cy="106" r="3" fill="#222" stroke="none"/>
+<path d="M150 106 L150 128" />
+<circle cx="150" cy="128" r="3" fill="#222" stroke="none"/>
+<path d="M150 128 L222 128 L222 144" />
+<path d="M222 144 V152.0 L228 155.0 L216 161.0 L228 167.0 L216 173.0 L228 179.0 L216 185.0 L222 188.0 V196" />
+<path d="M210 196 H234 M214 196 l-6 9 M222 196 l-6 9 M230 196 l-6 9" />
+<circle cx="138" cy="168" r="24"/>
+<path d="M88 168 L130 168" />
+<path d="M130 155 L130 181" />
+<path d="M130 162 L150 149 L150 128" />
+<path d="M130 174 L150 188 L150 218" />
+<path d="M150 188 l-10 -2 l6 -8 Z" fill="#222"/>
+<path d="M138 218 H162 M142 218 l-6 9 M150 218 l-6 9 M158 218 l-6 9" />
+<circle cx="88" cy="168" r="3" fill="#222" stroke="none"/>
+<path d="M58 168 L52 168" />
+<path d="M52 158 V178 M58 158 V178" />
+<path d="M58 168 L88 168" />
+<path d="M52 168 L20 168 L20 196" />
+<circle cx="20" cy="209" r="13"/>
+<path d="M12 209 q4 -8 8 0 t8 0" />
+<path d="M20 222 L20 250" />
+<path d="M8 250 H32 M12 250 l-6 9 M20 250 l-6 9 M28 250 l-6 9" />
+<path d="M88 168 L88 196" />
+<path d="M88 196 V204.0 L94 207.0 L82 213.0 L94 219.0 L82 225.0 L94 231.0 L82 237.0 L88 240.0 V248" />
+<path d="M76 260 H100 M80 260 l-6 9 M88 260 l-6 9 M96 260 l-6 9" />
+<path d="M88 248 L88 260" />
+<text x="72" y="52" text-anchor="middle" fill="#222" stroke="none" font-size="14">㉠</text>
+<path d="M82 52 L96 64" />
+<text x="92" y="134" text-anchor="middle" fill="#222" stroke="none" font-size="14">㉡</text>
+<path d="M100 138 L118 154" />
+<text x="256" y="134" text-anchor="middle" fill="#222" stroke="none" font-size="14">㉢</text>
+<path d="M246 136 L232 148" />
+</g>
+</svg>

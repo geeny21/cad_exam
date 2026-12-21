@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 68" width="256" height="68" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>음극 막대가 꺾인 다이오드 기호</title>
+<rect width="256" height="68" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 34 L116 34" />
+<path d="M116 21.0 L140 34 L116 47.0 Z" />
+<path d="M150 12 L140 22 V46 L130 56" />
+<path d="M140 34 L236 34" />
+</g>
+</svg>

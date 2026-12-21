@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 54" width="140" height="54" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A, B 입력 게이트 기호 3</title>
+<rect width="140" height="54" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="12" y="19" text-anchor="middle" fill="#222" stroke="none" font-size="13">A</text>
+<text x="12" y="41" text-anchor="middle" fill="#222" stroke="none" font-size="13">B</text>
+<path d="M22 15 L52 15" />
+<path d="M22 37 L52 37" />
+<path d="M52 8.0 Q81.9 8.0 98 26 Q81.9 44.0 52 44.0 Q64.88 26 52 8.0 Z" />
+<path d="M44 8 Q56 26 44 44" />
+<path d="M98 26 L115 26" />
+<text x="126" y="31" text-anchor="middle" fill="#222" stroke="none" font-size="13">Y</text>
+</g>
+</svg>

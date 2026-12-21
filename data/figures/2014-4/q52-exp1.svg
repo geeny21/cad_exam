@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 265" width="360" height="265" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>피드백 제어계, 가산점, 감산점, 분기점의 블록선도 표현</title>
+<rect width="360" height="265" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="180" y="16" text-anchor="middle" fill="#222" stroke="none">피드백 제어계의 표현</text>
+<path d="M15 65 L60 65" />
+<path d="M60 65 L52 61 L52 69 Z" fill="#222" stroke="none"/>
+<path d="M60 35 H120 V95 H60 Z" />
+<text x="90" y="52" text-anchor="middle" fill="#222" stroke="none" font-size="13">전달</text>
+<text x="90" y="68" text-anchor="middle" fill="#222" stroke="none" font-size="13">함수</text>
+<text x="90" y="86" text-anchor="middle" fill="#222" stroke="none" font-style="italic">G</text>
+<path d="M120 65 L170 65" />
+<text x="35" y="82" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X</text>
+<text x="147" y="82" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">Y=GX</text>
+<text x="192" y="40" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R</text>
+<path d="M185 50 L204 50" />
+<path d="M204 50 L196 46 L196 54 Z" fill="#222" stroke="none"/>
+<circle cx="210" cy="50" r="6"/>
+<text x="202" y="42" text-anchor="middle" fill="#222" stroke="none" font-size="12">+</text>
+<text x="202" y="68" text-anchor="middle" fill="#222" stroke="none" font-size="12">−</text>
+<path d="M216 50 L232 50" />
+<path d="M232 38 H258 V62 H232 Z" />
+<text x="245" y="54" text-anchor="middle" fill="#222" stroke="none" font-style="italic">G<tspan font-size="11" dy="4">1</tspan></text>
+<path d="M258 50 L272 50" />
+<path d="M272 38 H298 V62 H272 Z" />
+<text x="285" y="54" text-anchor="middle" fill="#222" stroke="none" font-style="italic">G<tspan font-size="11" dy="4">2</tspan></text>
+<path d="M298 50 L345 50" />
+<path d="M345 50 L337 46 L337 54 Z" fill="#222" stroke="none"/>
+<circle cx="320" cy="50" r="3" fill="#222" stroke="none"/>
+<text x="322" y="38" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C</text>
+<path d="M320 50 L320 90 L278 90" />
+<path d="M252 78 H278 V102 H252 Z" />
+<text x="265" y="95" text-anchor="middle" fill="#222" stroke="none" font-style="italic">H</text>
+<path d="M252 90 L210 90 L210 56" />
+<text x="65" y="130" text-anchor="middle" fill="#222" stroke="none">가산점</text>
+<text x="185" y="130" text-anchor="middle" fill="#222" stroke="none">감산점</text>
+<text x="300" y="130" text-anchor="middle" fill="#222" stroke="none">분기점</text>
+<path d="M20 165 L59 165" />
+<path d="M59 165 L51 161 L51 169 Z" fill="#222" stroke="none"/>
+<circle cx="65" cy="165" r="6"/>
+<path d="M71 165 L105 165" />
+<path d="M105 165 L97 161 L97 169 Z" fill="#222" stroke="none"/>
+<path d="M65 210 L65 171" />
+<path d="M65 171 L61 179 L69 179 Z" fill="#222" stroke="none"/>
+<text x="28" y="180" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X</text>
+<text x="52" y="180" text-anchor="middle" fill="#222" stroke="none" font-size="12">+</text>
+<text x="45" y="155" text-anchor="middle" fill="#222" stroke="none" font-size="12">+</text>
+<text x="90" y="155" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">Z=X+Y</text>
+<text x="65" y="228" text-anchor="middle" fill="#222" stroke="none" font-style="italic">Y</text>
+<path d="M140 165 L179 165" />
+<path d="M179 165 L171 161 L171 169 Z" fill="#222" stroke="none"/>
+<circle cx="185" cy="165" r="6"/>
+<path d="M191 165 L225 165" />
+<path d="M225 165 L217 161 L217 169 Z" fill="#222" stroke="none"/>
+<path d="M185 210 L185 171" />
+<path d="M185 171 L181 179 L189 179 Z" fill="#222" stroke="none"/>
+<text x="148" y="180" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X</text>
+<text x="172" y="180" text-anchor="middle" fill="#222" stroke="none" font-size="12">−</text>
+<text x="165" y="155" text-anchor="middle" fill="#222" stroke="none" font-size="12">+</text>
+<text x="210" y="155" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">Z=X−Y</text>
+<text x="185" y="228" text-anchor="middle" fill="#222" stroke="none" font-style="italic">Y</text>
+<path d="M265 165 L335 165" />
+<path d="M335 165 L327 161 L327 169 Z" fill="#222" stroke="none"/>
+<circle cx="300" cy="165" r="3" fill="#222" stroke="none"/>
+<path d="M300 165 L300 210" />
+<path d="M300 210 L296 202 L304 202 Z" fill="#222" stroke="none"/>
+<text x="272" y="182" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X</text>
+<text x="300" y="228" text-anchor="middle" fill="#222" stroke="none" font-style="italic">X</text>
+</g>
+</svg>

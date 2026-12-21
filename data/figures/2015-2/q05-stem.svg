@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 185" width="270" height="185" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A1, A2 2단 증폭기와 R1, R2 궤환 회로</title>
+<rect width="270" height="185" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 25 L30 25 L30 78" />
+<circle cx="30" cy="90" r="12"/>
+<text x="30" y="94" text-anchor="middle" fill="#222" stroke="none" font-size="12">Vs</text>
+<text x="15" y="78" text-anchor="middle" fill="#222" stroke="none">+</text>
+<text x="15" y="106" text-anchor="middle" fill="#222" stroke="none">−</text>
+<path d="M30 102 L30 155 L220 155" />
+<circle cx="62" cy="25" r="3.5" fill="#fff"/>
+<path d="M80 8.0 L106 25 L80 42.0 Z" />
+<text x="89" y="30" text-anchor="middle" fill="#222" stroke="none" font-size="12">A1</text>
+<path d="M66 25 L80 25" />
+<path d="M106 25 L150 25" />
+<path d="M150 8.0 L176 25 L150 42.0 Z" />
+<text x="159" y="30" text-anchor="middle" fill="#222" stroke="none" font-size="12">A2</text>
+<path d="M176 25 L216 25" />
+<circle cx="220" cy="25" r="3.5" fill="#fff"/>
+<circle cx="196" cy="25" r="3" fill="#222" stroke="none"/>
+<path d="M92 33 L92 72" />
+<path d="M100 55 L96 47 L104 47 Z" fill="#222" stroke="none"/>
+<path d="M100 38 L100 48" />
+<text x="110" y="48" text-anchor="middle" fill="#222" stroke="none">I'</text>
+<path d="M92 72 H109.0 L112.0 66 L118.0 78 L124.0 66 L130.0 78 L136.0 66 L142.0 78 L145.0 72 H162" />
+<text x="125" y="58" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">2</tspan></text>
+<path d="M162 72 L196 72 L196 25" />
+<path d="M112 85 L120 81 L120 89 Z" fill="#222" stroke="none"/>
+<path d="M118 85 L136 85" />
+<text x="128" y="99" text-anchor="middle" fill="#222" stroke="none">I</text>
+<path d="M92 90 V97.0 L98 100.0 L86 106.0 L98 112.0 L86 118.0 L98 124.0 L86 130.0 L92 133.0 V140" />
+<path d="M92 72 L92 90" />
+<path d="M92 140 L92 155" />
+<text x="70" y="130" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">1</tspan></text>
+<path d="M105 100 L105 122" />
+<path d="M105 130 L101 122 L109 122 Z" fill="#222" stroke="none"/>
+<text x="130" y="120" text-anchor="middle" fill="#222" stroke="none">(I'+I)</text>
+<path d="M162 34 L162 155" />
+<circle cx="220" cy="155" r="3.5" fill="#fff"/>
+<circle cx="92" cy="155" r="3" fill="#222" stroke="none"/>
+<circle cx="162" cy="155" r="3" fill="#222" stroke="none"/>
+<path d="M92 155 L92 168" />
+<path d="M80 168 H104 M84 168 l-6 9 M92 168 l-6 9 M100 168 l-6 9" />
+<text x="220" y="16" text-anchor="middle" fill="#222" stroke="none">+</text>
+<text x="220" y="94" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">0</tspan></text>
+<path d="M220 40 L220 75" />
+<path d="M220 105 L220 140" />
+</g>
+</svg>

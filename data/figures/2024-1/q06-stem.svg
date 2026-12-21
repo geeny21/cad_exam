@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 194" width="256" height="194" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>5옴 저항과 4옴·3옴·6옴 직병렬 저항 회로</title>
+<rect width="256" height="194" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 20 L110 20" />
+<path d="M110 20 H122.0 L125.0 14 L131.0 26 L137.0 14 L143.0 26 L149.0 14 L155.0 26 L158.0 20 H170" />
+<text x="140" y="10" text-anchor="middle" fill="#222" stroke="none" font-size="12">5[Ω]</text>
+<path d="M170 20 L240 20 L240 176 L148 176" />
+<path d="M20 20 L20 176 L130 176" />
+<path d="M130 166 L130 186" />
+<path d="M136 171 L136 181" />
+<path d="M142 166 L142 186" />
+<path d="M148 171 L148 181" />
+<circle cx="20" cy="100" r="3" fill="#222" stroke="none"/>
+<path d="M20 100 L40 100" />
+<path d="M40 100 H52.0 L55.0 94 L61.0 106 L67.0 94 L73.0 106 L79.0 94 L85.0 106 L88.0 100 H100" />
+<text x="70" y="90" text-anchor="middle" fill="#222" stroke="none" font-size="12">4[Ω]</text>
+<path d="M100 100 L130 100" />
+<circle cx="130" cy="100" r="3" fill="#222" stroke="none"/>
+<path d="M130 72 L130 128" />
+<path d="M130 72 L160 72" />
+<path d="M160 72 H167.0 L170.0 66 L176.0 78 L182.0 66 L188.0 78 L194.0 66 L200.0 78 L203.0 72 H210" />
+<text x="185" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="12">3[Ω]</text>
+<path d="M210 72 L240 72" />
+<circle cx="240" cy="72" r="3" fill="#222" stroke="none"/>
+<path d="M130 128 L160 128" />
+<path d="M160 128 H167.0 L170.0 122 L176.0 134 L182.0 122 L188.0 134 L194.0 122 L200.0 134 L203.0 128 H210" />
+<text x="185" y="116" text-anchor="middle" fill="#222" stroke="none" font-size="12">6[Ω]</text>
+<path d="M210 128 L240 128" />
+<circle cx="240" cy="128" r="3" fill="#222" stroke="none"/>
+<path d="M60 176 L68 172 L68 180 Z" fill="#222" stroke="none"/>
+<text x="58" y="166" text-anchor="middle" fill="#222" stroke="none" font-size="12">I = ?</text>
+<text x="146" y="158" text-anchor="middle" fill="#222" stroke="none" font-size="12">E = 12[V]</text>
+</g>
+</svg>

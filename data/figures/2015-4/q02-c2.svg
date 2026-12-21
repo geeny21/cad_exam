@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 132" width="185" height="132" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>직렬 C, 아래 방향 다이오드와 5V 전원(위가 +)</title>
+<rect width="185" height="132" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="8" cy="14" r="3.5" fill="#fff"/>
+<circle cx="8" cy="120" r="3.5" fill="#fff"/>
+<circle cx="172" cy="14" r="3.5" fill="#fff"/>
+<circle cx="172" cy="120" r="3.5" fill="#fff"/>
+<path d="M12 120 L168 120" />
+<circle cx="100" cy="14" r="3" fill="#222" stroke="none"/>
+<circle cx="100" cy="120" r="3" fill="#222" stroke="none"/>
+<circle cx="140" cy="14" r="3" fill="#222" stroke="none"/>
+<circle cx="140" cy="120" r="3" fill="#222" stroke="none"/>
+<path d="M12 14 H52.0 M60.0 14 H100 M52.0 4 V24 M60.0 4 V24" />
+<text x="56" y="38" text-anchor="middle" fill="#222" stroke="none">C</text>
+<path d="M100 14 L168 14" />
+<path d="M100 14 L100 36" />
+<path d="M91 36 H109 L100 52 Z M91 52 H109" />
+<path d="M100 52 L100 74" />
+<text x="118" y="48" text-anchor="middle" fill="#222" stroke="none">D</text>
+<path d="M88 74 H112 M94 84 H106" />
+<path d="M100 84 L100 120" />
+<text x="75" y="98" text-anchor="middle" fill="#222" stroke="none" font-size="12">5[V]</text>
+<path d="M140 14 V49.0 L146 52.0 L134 58.0 L146 64.0 L134 70.0 L146 76.0 L134 82.0 L140 85.0 V120" />
+<text x="158" y="72" text-anchor="middle" fill="#222" stroke="none">R</text>
+</g>
+</svg>

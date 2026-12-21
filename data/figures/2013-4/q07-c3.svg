@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>0V에서 3V 사이의 구형파</title>
+<rect width="200" height="100" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 85 H80 V25 H105 V85 H135 V25 H160 V85 H185" />
+<path d="M40 25 H80" stroke-dasharray="5 4"/>
+<path d="M65 28 L65 82" />
+<path d="M65 26 L61 34 L69 34 Z" fill="#222" stroke="none"/>
+<path d="M65 84 L61 76 L69 76 Z" fill="#222" stroke="none"/>
+<text x="40" y="60" text-anchor="middle" fill="#222" stroke="none">3[V]</text>
+<text x="30" y="90" text-anchor="middle" fill="#222" stroke="none">0</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 250" width="290" height="250" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>SCR, Diode, FET, UJT 기호 표</title>
+<rect width="290" height="250" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 5 H285 V245 H5 Z M145 5 V245 M5 25 H285 M5 120 H285 M5 140 H285" />
+<text x="75" y="19" text-anchor="middle" fill="#222" stroke="none" font-size="12">SCR</text>
+<text x="215" y="19" text-anchor="middle" fill="#222" stroke="none" font-size="12">Diode</text>
+<text x="75" y="135" text-anchor="middle" fill="#222" stroke="none" font-size="12">FET</text>
+<text x="215" y="135" text-anchor="middle" fill="#222" stroke="none" font-size="12">UJT</text>
+<circle cx="85" cy="36" r="3.5" fill="#fff"/>
+<path d="M85 40 L85 95" />
+<path d="M76 60 H94 L85 74 Z" fill="#222"/>
+<path d="M76 75 H94" />
+<circle cx="85" cy="99" r="3.5" fill="#fff"/>
+<path d="M85 75 L65 95" />
+<circle cx="62" cy="98" r="3.5" fill="#fff"/>
+<text x="68" y="41" text-anchor="middle" fill="#222" stroke="none" font-size="12">A</text>
+<text x="46" y="105" text-anchor="middle" fill="#222" stroke="none" font-size="12">G</text>
+<text x="100" y="105" text-anchor="middle" fill="#222" stroke="none" font-size="12">K</text>
+<path d="M181 72 L249 72" />
+<path d="M206 63 L223 72 L206 81 Z" fill="#222"/>
+<path d="M223 62 V82" />
+<circle cx="78" cy="192" r="27"/>
+<path d="M80 176 V208" />
+<path d="M80 180 L96 180 L96 150" />
+<path d="M80 204 L96 204 L96 236" />
+<path d="M35 200 L80 200" />
+<path d="M79 200 L71 196 L71 204 Z" fill="#222" stroke="none"/>
+<text x="108" y="157" text-anchor="middle" fill="#222" stroke="none" font-size="12">D</text>
+<text x="38" y="215" text-anchor="middle" fill="#222" stroke="none" font-size="12">G</text>
+<text x="108" y="234" text-anchor="middle" fill="#222" stroke="none" font-size="12">S</text>
+<circle cx="222" cy="192" r="27"/>
+<path d="M218 176 V208" />
+<path d="M218 180 L236 180 L236 150" />
+<path d="M218 204 L236 204 L236 236" />
+<path d="M178 182 L196 182 L217 194" />
+<path d="M216 193 L208 189 L208 197 Z" fill="#222" stroke="none"/>
+<text x="168" y="186" text-anchor="middle" fill="#222" stroke="none" font-size="12">E</text>
+<text x="250" y="160" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B<tspan font-size="11" dy="4">1</tspan></text>
+<text x="225" y="236" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B<tspan font-size="11" dy="4">2</tspan></text>
+</g>
+</svg>

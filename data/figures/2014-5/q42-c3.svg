@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>트랜지스터 기호</title>
+<rect width="80" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 40 L32 40" />
+<path d="M32 22 V58 M32 33 L56 14 V5 M32 47 L56 66 V75" />
+<path d="M56 66 L43 62 L49 54 Z" fill="#222"/>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 362 144" width="362" height="144" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>반가산기 두 개와 OR 게이트 한 개로 된 블록도</title>
+<rect width="362" height="144" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M58 8 H294 V136 H58 Z" />
+<path d="M38 28 H46 L52 34 L46 40 H38 Z" />
+<text x="24" y="38" text-anchor="middle" fill="#222" stroke="none" font-size="12">A</text>
+<path d="M38 72 H46 L52 78 L46 84 H38 Z" />
+<text x="24" y="82" text-anchor="middle" fill="#222" stroke="none" font-size="12">B</text>
+<path d="M38 116 H46 L52 122 L46 128 H38 Z" />
+<text x="22" y="126" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4">in</tspan></text>
+<path d="M82 18 H154 V90 H82 Z" />
+<text x="95" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="12">A</text>
+<text x="134" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="12">Sum</text>
+<text x="118" y="58" text-anchor="middle" fill="#222" stroke="none" font-size="12">HA</text>
+<text x="95" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="12">B</text>
+<text x="132" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="12">Carry</text>
+<path d="M184 18 H256 V90 H184 Z" />
+<text x="197" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="12">A</text>
+<text x="236" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="12">Sum</text>
+<text x="220" y="58" text-anchor="middle" fill="#222" stroke="none" font-size="12">HA</text>
+<text x="197" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="12">B</text>
+<text x="234" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="12">Carry</text>
+<path d="M52 34 L82 34" />
+<path d="M52 78 L82 78" />
+<path d="M154 34 L184 34" />
+<text x="169" y="50" text-anchor="middle" fill="#222" stroke="none" font-size="12">S1</text>
+<path d="M256 34 L314 34" />
+<path d="M314 28 H322 L328 34 L322 40 H314 Z" />
+<text x="346" y="38" text-anchor="middle" fill="#222" stroke="none" font-size="12">Sum</text>
+<path d="M52 122 L172 122 L172 78 L184 78" />
+<path d="M154 76 L162 76 L162 116 L232 116" />
+<text x="200" y="130" text-anchor="middle" fill="#222" stroke="none" font-size="12">C1</text>
+<path d="M256 76 L264 76 L264 98 L220 98 L220 106 L232 106" />
+<text x="280" y="94" text-anchor="middle" fill="#222" stroke="none" font-size="12">C2</text>
+<path d="M226 99.0 Q249.4 99.0 262 111 Q249.4 123.0 226 123.0 Q236.08 111 226 99.0 Z" />
+<path d="M262 111 L314 111" />
+<path d="M314 105 H322 L328 111 L322 117 H314 Z" />
+<text x="342" y="115" text-anchor="middle" fill="#222" stroke="none" font-style="italic">C<tspan font-size="11" dy="4">out</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 105" width="130" height="105" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>1H 224J가 표시된 마일러 콘덴서</title>
+<rect width="130" height="105" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 12 Q65 2 100 12 V60 Q65 66 30 60 Z" />
+<text x="65" y="30" text-anchor="middle" fill="#222" stroke="none">1 H</text>
+<text x="65" y="50" text-anchor="middle" fill="#222" stroke="none">224J</text>
+<path d="M42 63 V70 H54 V63 M76 63 V70 H88 V63" />
+<path d="M48 70 L48 100" />
+<path d="M82 70 L82 100" />
+</g>
+</svg>

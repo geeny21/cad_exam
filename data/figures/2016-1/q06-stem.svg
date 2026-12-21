@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 130" width="250" height="130" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>AND와 NOR의 출력을 OR로 합치는 논리회로</title>
+<rect width="250" height="130" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="20" y="24" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="20" y="44" text-anchor="middle" fill="#222" stroke="none">B</text>
+<path d="M30 20 L70 20" />
+<path d="M30 40 L70 40" />
+<path d="M70 13.0 H97.0 A17.0 17.0 0 0 1 97.0 47.0 H70 Z" />
+<circle cx="55" cy="40" r="3" fill="#222" stroke="none"/>
+<path d="M55 40 L55 88 L77 88" />
+<text x="20" y="114" text-anchor="middle" fill="#222" stroke="none">C</text>
+<path d="M30 108 L77 108" />
+<path d="M70 81.0 Q99.9 81.0 116 98 Q99.9 115.0 70 115.0 Q82.88 98 70 81.0 Z" />
+<circle cx="120" cy="98" r="4" fill="#fff"/>
+<path d="M114 30 L145 30 L145 54 L177 54" />
+<path d="M124 98 L145 98 L145 74 L177 74" />
+<path d="M170 45.0 Q199.9 45.0 216 64 Q199.9 83.0 170 83.0 Q182.88 64 170 45.0 Z" />
+<path d="M216 64 L232 64" />
+<text x="242" y="69" text-anchor="middle" fill="#222" stroke="none">Y</text>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 100" width="130" height="100" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>101K 표시 세라믹 콘덴서</title>
+<rect width="130" height="100" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="65" cy="34" rx="34" ry="26"/>
+<text x="65" y="40" text-anchor="middle" fill="#222" stroke="none">101K</text>
+<path d="M52 58 L52 92" />
+<path d="M78 58 L78 92" />
+</g>
+</svg>

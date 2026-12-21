@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 214" width="292" height="214" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>상승·하강 구간이 있는 펄스 파형과 A, B, C, D 폭</title>
+<rect width="292" height="214" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 188 L60 16" />
+<path d="M60 12 L56 20 L64 20 Z" fill="#222" stroke="none"/>
+<path d="M60 188 L276 188" />
+<path d="M280 188 L272 184 L272 192 Z" fill="#222" stroke="none"/>
+<text x="46" y="16" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">V</text>
+<text x="272" y="206" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">t</text>
+<path d="M76 188 C92 186 96 176 100 160 L120 72 C124 58 126 54 134 54 H176 C184 54 188 58 192 72 L226 160 C232 176 242 186 256 188" />
+<path d="M60 54 L134 54" />
+<text x="52" y="56" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="11">E</text>
+<path d="M60 66 L188 66" />
+<text x="52" y="76" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="11">0.9E</text>
+<path d="M60 118 L110 118" />
+<text x="52" y="122" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="11">0.5E</text>
+<path d="M60 176 L96 176" />
+<text x="52" y="180" text-anchor="end" fill="#222" stroke="none" font-style="italic" font-size="11">0.1E</text>
+<path d="M134 40 L146.0 40" />
+<path d="M164.0 40 L176 40" />
+<path d="M136 40 L144 36 L144 44 Z" fill="#222" stroke="none"/>
+<path d="M174 40 L166 36 L166 44 Z" fill="#222" stroke="none"/>
+<text x="155.0" y="44" text-anchor="middle" fill="#222" stroke="none" font-size="12">A</text>
+<path d="M124 24 L147.0 24" />
+<path d="M165.0 24 L188 24" />
+<path d="M126 24 L134 20 L134 28 Z" fill="#222" stroke="none"/>
+<path d="M186 24 L178 20 L178 28 Z" fill="#222" stroke="none"/>
+<text x="156.0" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="12">B</text>
+<path d="M110 118 L150.5 118" />
+<path d="M168.5 118 L209 118" />
+<path d="M112 118 L120 114 L120 122 Z" fill="#222" stroke="none"/>
+<path d="M207 118 L199 114 L199 122 Z" fill="#222" stroke="none"/>
+<text x="159.5" y="122" text-anchor="middle" fill="#222" stroke="none" font-size="12">C</text>
+<path d="M96 176 L156.5 176" />
+<path d="M174.5 176 L235 176" />
+<path d="M98 176 L106 172 L106 180 Z" fill="#222" stroke="none"/>
+<path d="M233 176 L225 172 L225 180 Z" fill="#222" stroke="none"/>
+<text x="165.5" y="180" text-anchor="middle" fill="#222" stroke="none" font-size="12">D</text>
+<path d="M124 14 L124 58" />
+<path d="M188 14 L188 66" />
+<path d="M134 32 L134 54" />
+<path d="M176 32 L176 54" />
+</g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 265" width="365" height="265" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>TR, UJT, DIAC, TRIAC 기호</title>
+<rect width="365" height="265" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="80" y="16" text-anchor="middle" fill="#222" stroke="none">트랜지스터(TR)</text>
+<text x="255" y="16" text-anchor="middle" fill="#222" stroke="none">단일 접합 트랜지스터(UJT)</text>
+<circle cx="52" cy="70" r="24"/>
+<path d="M16 70 L44 70" />
+<path d="M44 57 L44 83" />
+<path d="M44 64 L60 52 L60 38" />
+<path d="M44 76 L60 88 L60 102" />
+<path d="M46 77.5 L56 80 L51 87 Z" fill="#222"/>
+<path d="M60 38 L60 30" />
+<path d="M60 102 L60 110" />
+<circle cx="128" cy="70" r="24"/>
+<path d="M92 70 L120 70" />
+<path d="M120 57 L120 83" />
+<path d="M120 64 L136 52 L136 38" />
+<path d="M120 76 L136 88 L136 102" />
+<path d="M136 88 L126 85.5 L131 78.5 Z" fill="#222"/>
+<path d="M136 38 L136 30" />
+<path d="M136 102 L136 110" />
+<text x="55" y="128" text-anchor="middle" fill="#222" stroke="none" font-size="12">TR−PNP형</text>
+<text x="125" y="128" text-anchor="middle" fill="#222" stroke="none" font-size="12">TR−NPN형</text>
+<circle cx="255" cy="75" r="26"/>
+<path d="M253 58 L253 92" />
+<path d="M253 64 L271 64 L271 35" />
+<path d="M253 86 L271 86 L271 115" />
+<path d="M211 75 L231 75 L253 83" />
+<path d="M253 83 L242 80 L247 73 Z" fill="#222"/>
+<text x="284" y="38" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B<tspan font-size="11" dy="4">1</tspan></text>
+<text x="284" y="118" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B<tspan font-size="11" dy="4">2</tspan></text>
+<text x="200" y="80" text-anchor="middle" fill="#222" stroke="none">E</text>
+<text x="80" y="150" text-anchor="middle" fill="#222" stroke="none">다이액(DIAC)</text>
+<text x="255" y="150" text-anchor="middle" fill="#222" stroke="none">트라이액(TRIAC)</text>
+<circle cx="80" cy="170" r="3.5" fill="#fff"/>
+<path d="M80 174 L80 196" />
+<path d="M58 196 L102 196" />
+<path d="M58 216 L102 216" />
+<path d="M60 196 H80 L70 216 Z" fill="#222"/>
+<path d="M80 216 H100 L90 196 Z" fill="#222"/>
+<path d="M80 216 L80 240" />
+<circle cx="80" cy="244" r="3.5" fill="#fff"/>
+<circle cx="250" cy="170" r="3.5" fill="#fff"/>
+<path d="M250 174 L250 196" />
+<path d="M228 196 L272 196" />
+<path d="M228 216 L272 216" />
+<path d="M230 196 H250 L240 216 Z" fill="#222"/>
+<path d="M250 216 H270 L260 196 Z" fill="#222"/>
+<path d="M250 216 L250 240" />
+<circle cx="250" cy="244" r="3.5" fill="#fff"/>
+<path d="M256 196 L275 182" />
+<circle cx="278" cy="180" r="3.5" fill="#fff"/>
+<text x="290" y="184" text-anchor="middle" fill="#222" stroke="none">G</text>
+<text x="236" y="174" text-anchor="middle" fill="#222" stroke="none" font-style="italic">T<tspan font-size="11" dy="4">1</tspan></text>
+<text x="266" y="248" text-anchor="middle" fill="#222" stroke="none" font-style="italic">T<tspan font-size="11" dy="4">2</tspan></text>
+</g>
+</svg>

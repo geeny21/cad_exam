@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" width="340" height="200" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>하드웨어의 구성도</title>
+<rect width="340" height="200" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="96" text-anchor="middle" fill="#222" stroke="none" font-size="12">하드웨어</text>
+<path d="M64 92 L78 92" />
+<path d="M90 44 L78 44 L78 140 L90 140" />
+<text x="112" y="48" text-anchor="middle" fill="#222" stroke="none" font-size="12">본체</text>
+<text x="122" y="144" text-anchor="middle" fill="#222" stroke="none" font-size="12">주변장치</text>
+<path d="M132 44 L154 44" />
+<path d="M164 22 L154 22 L154 58 L164 58" />
+<text x="168" y="26" text-anchor="start" fill="#222" stroke="none" font-size="12">주기억장치</text>
+<text x="168" y="62" text-anchor="start" fill="#222" stroke="none" font-size="12">중앙처리장치</text>
+<path d="M248 58 L260 58" />
+<path d="M270 44 L260 44 L260 74 L270 74" />
+<text x="274" y="48" text-anchor="start" fill="#222" stroke="none" font-size="12">연산장치</text>
+<text x="274" y="78" text-anchor="start" fill="#222" stroke="none" font-size="12">제어장치</text>
+<path d="M154 140 L164 140" />
+<path d="M164 108 L154 108 L154 186 L164 186" />
+<path d="M154 134 L164 134" />
+<path d="M154 160 L164 160" />
+<text x="168" y="112" text-anchor="start" fill="#222" stroke="none" font-size="12">입력장치</text>
+<text x="168" y="138" text-anchor="start" fill="#222" stroke="none" font-size="12">출력장치</text>
+<text x="168" y="164" text-anchor="start" fill="#222" stroke="none" font-size="12">보조기억장치</text>
+<text x="168" y="190" text-anchor="start" fill="#222" stroke="none" font-size="12">기타 장치</text>
+</g>
+</svg>

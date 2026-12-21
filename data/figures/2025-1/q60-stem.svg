@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 116" width="228" height="116" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>여러 가지 곡선으로 이루어진 제도용구</title>
+<rect width="228" height="116" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 74 C14 40 40 12 72 12 C110 12 92 46 122 44 C152 42 150 20 178 24 C206 30 210 52 190 56 C176 58 176 44 162 48 C196 52 214 70 206 90 C190 118 120 106 72 100 C36 96 22 92 20 74 Z" fill="#ddd" stroke="#222"/>
+<path d="M36 66 C32 40 54 26 70 28 C88 30 76 44 62 44 C52 46 58 58 44 70 Z" fill="#fff" stroke="#222"/>
+<path d="M90 82 C90 68 112 62 128 66 C150 74 176 70 184 80 C176 94 110 94 90 82 Z" fill="#fff" stroke="#222"/>
+<circle cx="112" cy="52" r="2" fill="#222" stroke="#222"/>
+</g>
+</svg>

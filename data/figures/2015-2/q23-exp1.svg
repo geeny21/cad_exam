@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 95" width="190" height="95" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>EX-OR 게이트 기호</title>
+<rect width="190" height="95" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="20" y="29" text-anchor="middle" fill="#222" stroke="none" font-style="italic">A</text>
+<text x="20" y="49" text-anchor="middle" fill="#222" stroke="none" font-style="italic">B</text>
+<path d="M28 25 L68 25" />
+<path d="M28 45 L68 45" />
+<path d="M68 17.0 Q96.6 17.0 112 35 Q96.6 53.0 68 53.0 Q80.32 35 68 17.0 Z" />
+<path d="M60 17 Q72 35 60 53" />
+<path d="M112 35 L150 35" />
+<text x="162" y="40" text-anchor="middle" fill="#222" stroke="none" font-style="italic">Y</text>
+<text x="90" y="75" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="13">Y=A⊕B</text>
+</g>
+</svg>

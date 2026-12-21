@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 200" width="236" height="200" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>베이스 저항과 컬렉터 저항이 있는 트랜지스터 회로</title>
+<rect width="236" height="200" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(10,0)">
+<text x="150" y="14" text-anchor="middle" fill="#222" stroke="none" font-style="italic">+V<tspan font-size="11" dy="4">cc</tspan></text>
+<text x="146" y="30" text-anchor="middle" fill="#222" stroke="none" font-size="12">+10[V]</text>
+<circle cx="140" cy="42" r="3.5" fill="#fff"/>
+<path d="M140 46 V55.0 L146 58.0 L134 64.0 L146 70.0 L134 76.0 L146 82.0 L134 88.0 L140 91.0 V100" />
+<text x="118" y="66" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">C</tspan></text>
+<text x="150" y="92" text-anchor="start" fill="#222" stroke="none" font-size="11">1.0[kΩ]</text>
+<circle cx="140" cy="104" r="3" fill="#222" stroke="none"/>
+<path d="M140 100 L140 118" />
+<path d="M140 104 L210 104" />
+<circle cx="214" cy="104" r="3.5" fill="#fff"/>
+<circle cx="134" cy="144" r="18"/>
+<path d="M104 144 H128 M128 134 V154" />
+<path d="M128 140 L140 128 V118" />
+<path d="M128 148 L140 160 V170" />
+<path d="M140 160 L137.1 151.5 L131.5 157.1 Z" fill="#222" stroke="none"/>
+<path d="M140 170 L140 186" />
+<path d="M130 186 L150 186" />
+<path d="M134 191 L146 191" />
+<path d="M138 196 L142 196" />
+<circle cx="24" cy="144" r="3.5" fill="#fff"/>
+<path d="M28 144 L44 144" />
+<path d="M44 144 H56.0 L59.0 138 L65.0 150 L71.0 138 L77.0 150 L83.0 138 L89.0 150 L92.0 144 H104" />
+<text x="74" y="130" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">B</tspan></text>
+<text x="8" y="148" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">IN</tspan></text>
+</g>
+</g>
+</svg>

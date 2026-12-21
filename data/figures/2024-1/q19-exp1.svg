@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318 136" width="318" height="136" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>원시파일, 목적파일, 실행파일이 만들어지는 절차</title>
+<rect width="318" height="136" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 42 H96 V86 H10 Z" />
+<text x="53" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="12">원시파일</text>
+<text x="53" y="77" text-anchor="middle" fill="#222" stroke="none" font-size="12">(*.C, *.CPP)</text>
+<path d="M116 42 H202 V86 H116 Z" />
+<text x="159" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="12">목적파일</text>
+<text x="159" y="77" text-anchor="middle" fill="#222" stroke="none" font-size="12">(*.OBJ)</text>
+<path d="M222 42 H308 V86 H222 Z" />
+<text x="265" y="60" text-anchor="middle" fill="#222" stroke="none" font-size="12">실행파일</text>
+<text x="265" y="77" text-anchor="middle" fill="#222" stroke="none" font-size="12">(*.EXE)</text>
+<path d="M53 86 L53 112 L159 112 L159 92" />
+<path d="M159 90 L155 98 L163 98 Z" fill="#222" stroke="none"/>
+<text x="106" y="128" text-anchor="middle" fill="#222" stroke="none" font-size="12">Compile</text>
+<path d="M159 42 L159 16 L265 16 L265 36" />
+<path d="M265 39 L261 31 L269 31 Z" fill="#222" stroke="none"/>
+<text x="212" y="11" text-anchor="middle" fill="#222" stroke="none" font-size="12">Link</text>
+</g>
+</svg>

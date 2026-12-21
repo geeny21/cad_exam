@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 44" width="110" height="44" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>AND 게이트 기호</title>
+<rect width="110" height="44" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="10" y="17" text-anchor="middle" fill="#222" stroke="none" font-size="12">A</text>
+<text x="10" y="37" text-anchor="middle" fill="#222" stroke="none" font-size="12">B</text>
+<path d="M18 13 L34 13" />
+<path d="M18 31 L34 31" />
+<path d="M34 6.0 H58.0 A16.0 16.0 0 0 1 58.0 38.0 H34 Z" />
+<path d="M74 22 L90 22" />
+<text x="100" y="27" text-anchor="middle" fill="#222" stroke="none" font-size="12">X</text>
+</g>
+</svg>

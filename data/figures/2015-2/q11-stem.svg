@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 135" width="220" height="135" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>UJT 이완 발진회로, A점과 B점</title>
+<rect width="220" height="135" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 12 L185 12" />
+<circle cx="189" cy="12" r="3.5" fill="#fff"/>
+<path d="M50 12 V18.0 L56 21.0 L44 27.0 L56 33.0 L44 39.0 L56 45.0 L44 51.0 L50 54.0 V60" />
+<path d="M50 60 L50 70" />
+<circle cx="28" cy="60" r="3.5" fill="#fff"/>
+<path d="M32 60 L100 60" />
+<circle cx="50" cy="60" r="3" fill="#222" stroke="none"/>
+<path d="M40 82 H60 M40 90 H60 M50 60 V82 M50 90 V118" />
+<path d="M50 118 L185 118" />
+<circle cx="189" cy="118" r="3.5" fill="#fff"/>
+<circle cx="125" cy="60" r="24"/>
+<path d="M121 45 L121 75" />
+<path d="M121 68 L108 65 L114 58 Z" fill="#222"/>
+<path d="M100 60 L121 68" />
+<path d="M121 52 L140 52 L140 45" />
+<path d="M140 12 V10.5 L146 13.5 L134 19.5 L146 25.5 L134 31.5 L146 37.5 L134 43.5 L140 46.5 V45" />
+<path d="M121 68 L140 68 L140 82" />
+<path d="M140 82 V82.0 L146 85.0 L134 91.0 L146 97.0 L134 103.0 L146 109.0 L134 115.0 L140 118.0 V118" />
+<path d="M140 84 L185 84" />
+<circle cx="189" cy="84" r="3.5" fill="#fff"/>
+<circle cx="140" cy="12" r="3" fill="#222" stroke="none"/>
+<circle cx="140" cy="84" r="3" fill="#222" stroke="none"/>
+<circle cx="140" cy="118" r="3" fill="#222" stroke="none"/>
+<text x="14" y="65" text-anchor="middle" fill="#222" stroke="none">A</text>
+<text x="204" y="89" text-anchor="middle" fill="#222" stroke="none">B</text>
+</g>
+</svg>

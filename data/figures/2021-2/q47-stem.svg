@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 215" width="380" height="215" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>상하 양면에 회로가 있고 스루홀과 비아 홀로 연결된 PCB 단면 입체도</title>
+<rect width="380" height="215" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 110 L110 50 H300 L240 110 Z M50 110 V160 H240 V110 M240 160 L300 100 V50" />
+<ellipse cx="130" cy="76" rx="28" ry="12"/>
+<ellipse cx="130" cy="76" rx="16" ry="7"/>
+<ellipse cx="245" cy="72" rx="28" ry="12"/>
+<ellipse cx="245" cy="72" rx="16" ry="7"/>
+<ellipse cx="78" cy="100" rx="9" ry="4"/>
+<path d="M87 100 L140 100 L182 58" />
+<path d="M100 106 L146 106 L194 58" />
+<path d="M80 160 V118 Q102 100 124 118 V160 M88 160 V116 M116 160 V116 M150 160 V110 M158 160 V110 M164 160 V110 M172 160 V110" />
+<text x="95" y="20" text-anchor="middle" fill="#222" stroke="none" font-size="13">상면 회로(동박+동 도금)</text>
+<path d="M62 26 L62 96" />
+<path d="M62 96 L58 88 L66 88 Z" fill="#222" stroke="none"/>
+<path d="M102 190 L102 134" />
+<path d="M102 134 L98 142 L106 142 Z" fill="#222" stroke="none"/>
+<text x="80" y="205" text-anchor="middle" fill="#222" stroke="none" font-size="12">부품실장 스루홀</text>
+<path d="M161 190 L161 150" />
+<path d="M161 150 L157 158 L165 158 Z" fill="#222" stroke="none"/>
+<text x="176" y="205" text-anchor="middle" fill="#222" stroke="none" font-size="12">소경 Via Hole</text>
+<path d="M272 190 L272 128" />
+<path d="M272 128 L268 136 L276 136 Z" fill="#222" stroke="none"/>
+<text x="290" y="205" text-anchor="middle" fill="#222" stroke="none" font-size="12">절연체(유리천+에폭시 수지)</text>
+</g>
+</svg>

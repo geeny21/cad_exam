@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 45" width="150" height="45" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>삼각형과 꺾인 막대의 다이오드 기호</title>
+<rect width="150" height="45" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M63 9 L85 22 L63 35 Z" fill="#222"/>
+<path d="M93 5 L85 11 V33 L77 39" />
+<path d="M13 8 H27 V36 H13 Z" />
+<path d="M123 8 H137 V36 H123 Z" />
+<path d="M27 22 L63 22" />
+<path d="M85 22 L123 22" />
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 60" width="170" height="60" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>화살표가 겹친 평행판 기호와 ‘저항’</title>
+<rect width="170" height="60" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 34 H51.0 M59.0 34 H100 M51.0 24 V44 M59.0 24 V44" />
+<path d="M35 52 L72 14" />
+<path d="M72 14 L68 22 L76 22 Z" fill="#222" stroke="none"/>
+<text x="135" y="39" text-anchor="middle" fill="#222" stroke="none">: 저항</text>
+</g>
+</svg>

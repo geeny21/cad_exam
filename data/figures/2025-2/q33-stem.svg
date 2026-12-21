@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 50" width="130" height="50" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>2입력 NAND 게이트</title>
+<rect width="130" height="50" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="15" y="17" text-anchor="middle" fill="#222" stroke="none" font-size="12">A</text>
+<text x="15" y="39" text-anchor="middle" fill="#222" stroke="none" font-size="12">B</text>
+<path d="M25 13 L45 13" />
+<path d="M25 35 L45 35" />
+<path d="M45 4 H68 C90 4 90 44 68 44 H45 Z" />
+<circle cx="89" cy="24" r="4"/>
+<path d="M93 24 L110 24" />
+<text x="118" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="12">X</text>
+</g>
+</svg>

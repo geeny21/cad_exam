@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 85" width="230" height="85" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>황색, 녹색, 주황색, 금색 띠 저항</title>
+<rect width="230" height="85" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 35 L30 35" />
+<path d="M30 10 H200 V60 H30 Z" />
+<path d="M200 35 L225 35" />
+<rect x="45" y="10" width="10" height="50" fill="currentColor"/>
+<text x="50" y="78" text-anchor="middle" fill="#222" stroke="none" font-size="12">황색</text>
+<rect x="80" y="10" width="10" height="50" fill="currentColor"/>
+<text x="85" y="78" text-anchor="middle" fill="#222" stroke="none" font-size="12">녹색</text>
+<rect x="115" y="10" width="10" height="50" fill="currentColor"/>
+<text x="120" y="78" text-anchor="middle" fill="#222" stroke="none" font-size="12">주황색</text>
+<rect x="150" y="10" width="10" height="50" fill="currentColor"/>
+<text x="155" y="78" text-anchor="middle" fill="#222" stroke="none" font-size="12">금색</text>
+</g>
+</svg>

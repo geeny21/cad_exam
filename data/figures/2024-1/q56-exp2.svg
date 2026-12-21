@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 122" width="265" height="122" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>지름 1[mm] 코퍼와 지름 2~3[mm] 솔더 마스크 제거 영역</title>
+<rect width="265" height="122" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="150" cy="76" r="36"/>
+<circle cx="150" cy="76" r="15"/>
+<path d="M150 40 L80 40" />
+<path d="M150 112 L80 112" />
+<path d="M88 42 L88 110" />
+<path d="M88 40 L84 48 L92 48 Z" fill="#222" stroke="none"/>
+<path d="M88 112 L84 104 L92 104 Z" fill="#222" stroke="none"/>
+<text x="48" y="81" text-anchor="middle" fill="#222" stroke="none" font-size="12">2~3[mm]</text>
+<path d="M150 61 L210 61" />
+<path d="M150 91 L210 91" />
+<path d="M204 63 L204 89" />
+<path d="M204 61 L200 69 L208 69 Z" fill="#222" stroke="none"/>
+<path d="M204 91 L200 83 L208 83 Z" fill="#222" stroke="none"/>
+<text x="240" y="81" text-anchor="middle" fill="#222" stroke="none" font-size="12">1[mm]</text>
+<text x="78" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="12">Solder Mask 제거</text>
+<path d="M112 20 L130 52" />
+<path d="M130 52 L126 44 L134 44 Z" fill="#222" stroke="none"/>
+<text x="214" y="24" text-anchor="middle" fill="#222" stroke="none" font-size="12">Copper</text>
+<path d="M198 28 L158 70" />
+<path d="M158 70 L154 62 L162 62 Z" fill="#222" stroke="none"/>
+</g>
+</svg>

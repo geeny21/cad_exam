@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 60" width="170" height="60" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>지그재그 기호와 ‘콘덴서’</title>
+<rect width="170" height="60" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 32 H37.0 L40.0 26 L46.0 38 L52.0 26 L58.0 38 L64.0 26 L70.0 38 L73.0 32 H100" />
+<text x="135" y="37" text-anchor="middle" fill="#222" stroke="none">: 콘덴서</text>
+</g>
+</svg>

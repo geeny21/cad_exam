@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 244" width="285" height="244" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>각 부의 명칭과 설명 쪽을 표시한 카메라 그림</title>
+<rect width="285" height="244" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 92 L232 80 Q252 82 250 100 L244 172 Q240 184 226 184 L96 194 Q82 194 82 180 Z" />
+<path d="M122 104 H188 V160 H122 Z" />
+<path d="M80 116 L32 118 V166 L80 162 M40 126 H72 V156 H40 Z" />
+<circle cx="204" cy="172" r="8"/>
+<circle cx="220" cy="172" r="8"/>
+<circle cx="138" cy="176" r="3"/>
+<circle cx="152" cy="176" r="3"/>
+<path d="M222 108 l14 14 l-14 14 l-14 -14 Z" />
+<path d="M150 84 H168 V92 H150 Z" />
+<text x="46" y="40" text-anchor="middle" fill="#222" stroke="none" font-size="12">액정 모니터</text>
+<text x="46" y="54" text-anchor="middle" fill="#222" stroke="none" font-size="12">(P.13)</text>
+<path d="M52 60 L60 122" />
+<text x="159" y="28" text-anchor="middle" fill="#222" stroke="none" font-size="12">뷰파인더</text>
+<path d="M159 34 L159 84" />
+<text x="236" y="24" text-anchor="middle" fill="#222" stroke="none" font-size="12">조정부</text>
+<text x="236" y="38" text-anchor="middle" fill="#222" stroke="none" font-size="12">(P.10)</text>
+<path d="M236 44 L222 108" />
+<text x="96" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="12">세트</text>
+<text x="96" y="236" text-anchor="middle" fill="#222" stroke="none" font-size="12">(P.3)</text>
+<path d="M100 208 L137 179" />
+<text x="154" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="12">메뉴</text>
+<text x="154" y="236" text-anchor="middle" fill="#222" stroke="none" font-size="12">(P.5)</text>
+<path d="M154 208 L152 180" />
+<text x="224" y="222" text-anchor="middle" fill="#222" stroke="none" font-size="12">기능 조정</text>
+<text x="224" y="236" text-anchor="middle" fill="#222" stroke="none" font-size="12">(P.7)</text>
+<path d="M222 208 L214 180" />
+</g>
+</svg>

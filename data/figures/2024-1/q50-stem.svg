@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 160" width="270" height="160" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>7812라고 표시된 3단자 부품 기호</title>
+<rect width="270" height="160" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M45 20 H225 V115 H45 Z" />
+<text x="73" y="14" text-anchor="middle" fill="#222" stroke="none" font-size="13">7812</text>
+<path d="M15 38 L45 38" />
+<path d="M225 38 L255 38" />
+<path d="M135 115 L135 148" />
+<text x="24" y="33" text-anchor="middle" fill="#222" stroke="none" font-size="13">1</text>
+<text x="245" y="33" text-anchor="middle" fill="#222" stroke="none" font-size="13">2</text>
+<text x="128" y="140" text-anchor="middle" fill="#222" stroke="none" font-size="13">3</text>
+<text x="63" y="42" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">IN</tspan></text>
+<text x="200" y="42" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">OUT</tspan></text>
+<text x="135" y="100" text-anchor="middle" fill="#222" stroke="none" font-size="12">GND</text>
+</g>
+</svg>

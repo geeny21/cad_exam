@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 162" width="310" height="162" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>R1~R4와 검류계 G로 된 휘트스톤 브리지</title>
+<rect width="310" height="162" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(0,8)">
+<circle cx="60" cy="56" r="3" fill="#222" stroke="none"/>
+<path d="M60 24 L60 96" />
+<circle cx="260" cy="56" r="3" fill="#222" stroke="none"/>
+<path d="M260 24 L260 96" />
+<path d="M60 24 L70 24" />
+<path d="M70 24 H82.0 L85.0 18 L91.0 30 L97.0 18 L103.0 30 L109.0 18 L115.0 30 L118.0 24 H130" />
+<text x="96" y="8" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">1</tspan></text>
+<path d="M130 24 L190 24" />
+<path d="M190 24 H202.0 L205.0 18 L211.0 30 L217.0 18 L223.0 30 L229.0 18 L235.0 30 L238.0 24 H250" />
+<text x="216" y="8" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">2</tspan></text>
+<path d="M250 24 L260 24" />
+<path d="M60 96 L70 96" />
+<path d="M70 96 H82.0 L85.0 90 L91.0 102 L97.0 90 L103.0 102 L109.0 90 L115.0 102 L118.0 96 H130" />
+<text x="96" y="80" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">3</tspan></text>
+<path d="M130 96 L190 96" />
+<path d="M190 96 H202.0 L205.0 90 L211.0 102 L217.0 90 L223.0 102 L229.0 90 L235.0 102 L238.0 96 H250" />
+<text x="216" y="80" text-anchor="middle" fill="#222" stroke="none" font-style="italic">R<tspan font-size="11" dy="4">4</tspan></text>
+<path d="M250 96 L260 96" />
+<circle cx="160" cy="24" r="3" fill="#222" stroke="none"/>
+<circle cx="160" cy="96" r="3" fill="#222" stroke="none"/>
+<path d="M160 24 L160 44" />
+<circle cx="160" cy="60" r="16"/>
+<text x="160" y="65" text-anchor="middle" fill="#222" stroke="none" font-style="italic">G</text>
+<path d="M160 76 L160 96" />
+<path d="M60 56 L24 56 L24 134 L146 134" />
+<path d="M146 122 L146 146" />
+<path d="M154 128 L154 140" />
+<path d="M164 122 L164 146" />
+<path d="M172 128 L172 140" />
+<path d="M172 134 L296 134 L296 56 L260 56" />
+<text x="159" y="116" text-anchor="middle" fill="#222" stroke="none" font-style="italic" font-size="12">V</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 140" width="290" height="140" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>직렬 콘덴서와 2V 바이어스 다이오드 클램프 회로</title>
+<rect width="290" height="140" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="30" cy="20" r="3.5" fill="#fff"/>
+<path d="M34 20 L141 20" />
+<path d="M141 9 V31 M149 9 V31" />
+<path d="M149 20 L256 20" />
+<circle cx="260" cy="20" r="3.5" fill="#fff"/>
+<text x="145" y="46" text-anchor="middle" fill="#222" stroke="none">C</text>
+<text x="260" y="46" text-anchor="middle" fill="#222" stroke="none">출력</text>
+<text x="30" y="46" text-anchor="middle" fill="#222" stroke="none">입력</text>
+<path d="M40 52 L68 82" />
+<path d="M71 86 L61 82 L67 76 Z" fill="#222"/>
+<path d="M50 90 H80 V60 H110 V90 H140 V60 H170 V90 H195" />
+<path d="M170 60 H200" stroke-dasharray="5 4"/>
+<path d="M185 64 L185 86" />
+<path d="M185 61 L181 69 L189 69 Z" fill="#222" stroke="none"/>
+<path d="M185 89 L181 81 L189 81 Z" fill="#222" stroke="none"/>
+<text x="203" y="80" text-anchor="middle" fill="#222" stroke="none">3[V]</text>
+<path d="M225 20 L225 38" />
+<path d="M216 38 H234" />
+<path d="M225 38 L216 55 H234 Z" fill="#222"/>
+<path d="M225 55 L225 88" />
+<path d="M213 88 H237 M219 96 H231" />
+<path d="M225 96 L225 125" />
+<text x="208" y="53" text-anchor="middle" fill="#222" stroke="none">D</text>
+<text x="240" y="97" text-anchor="start" fill="#222" stroke="none">2[V]</text>
+<circle cx="30" cy="125" r="3.5" fill="#fff"/>
+<path d="M34 125 L256 125" />
+<circle cx="260" cy="125" r="3.5" fill="#fff"/>
+<circle cx="225" cy="20" r="3" fill="#222" stroke="none"/>
+<circle cx="225" cy="125" r="3" fill="#222" stroke="none"/>
+</g>
+</svg>
