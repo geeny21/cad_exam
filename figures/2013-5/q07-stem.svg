@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" width="260" height="180" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>출력을 반전 입력에 직접 되먹임한 연산증폭기</title>
+<rect width="260" height="180" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 55 L50 15 L200 15 L200 75" />
+<path d="M50 55 L100 55" />
+<path d="M100 45 L170 75 L100 105 Z" />
+<text x="108" y="60" text-anchor="middle" fill="#222" stroke="none">−</text>
+<text x="108" y="100" text-anchor="middle" fill="#222" stroke="none">+</text>
+<text x="128" y="80" text-anchor="middle" fill="#222" stroke="none">A</text>
+<path d="M170 75 L236 75" />
+<circle cx="240" cy="75" r="3.5" fill="#fff"/>
+<text x="232" y="62" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">o</tspan></text>
+<path d="M100 95 L50 95 L50 114" />
+<circle cx="50" cy="118" r="3.5" fill="#fff"/>
+<text x="68" y="128" text-anchor="middle" fill="#222" stroke="none" font-style="italic">V<tspan font-size="11" dy="4">i</tspan></text>
+<circle cx="50" cy="140" r="3.5" fill="#fff"/>
+<path d="M50 144 L50 158" />
+<path d="M38 158 H62 M43 164 H57 M47 170 H53" />
+<circle cx="200" cy="75" r="3" fill="#222" stroke="none"/>
+</g>
+</svg>

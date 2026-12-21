@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 60" width="170" height="60" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>코일 모양 기호와 ‘코일’</title>
+<rect width="170" height="60" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 40 L30 40" />
+<path d="M30 40 C28 10 52 10 46 40 C44 10 68 10 62 40 C60 10 84 10 78 40" />
+<path d="M78 40 L100 40" />
+<text x="135" y="45" text-anchor="middle" fill="#222" stroke="none">: 코일</text>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>2V에서 5V 사이의 구형파</title>
+<rect width="200" height="100" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 55 H80 V25 H105 V55 H135 V25 H160 V55 H185" />
+<path d="M40 25 H80" stroke-dasharray="5 4"/>
+<path d="M45 85 H185" stroke-dasharray="5 4"/>
+<path d="M65 30 L65 50" />
+<path d="M65 27 L61 35 L69 35 Z" fill="#222" stroke="none"/>
+<path d="M65 53 L61 45 L69 45 Z" fill="#222" stroke="none"/>
+<text x="38" y="44" text-anchor="middle" fill="#222" stroke="none">3[V]</text>
+<path d="M65 58 L65 82" />
+<path d="M65 56 L61 64 L69 64 Z" fill="#222" stroke="none"/>
+<text x="44" y="72" text-anchor="middle" fill="#222" stroke="none">2[V]</text>
+<text x="30" y="90" text-anchor="middle" fill="#222" stroke="none">0</text>
+</g>
+</svg>

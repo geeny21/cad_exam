@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 50" width="120" height="50" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>지그재그 기호</title>
+<rect width="120" height="50" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 25 H42.0 L45.0 19 L51.0 31 L57.0 19 L63.0 31 L69.0 19 L75.0 31 L78.0 25 H110" />
+</g>
+</svg>

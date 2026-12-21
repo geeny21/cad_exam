@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 120" width="230" height="120" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>PNP형과 NPN형 트랜지스터</title>
+<rect width="230" height="120" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="50" cy="45" r="24"/>
+<path d="M14 45 L42 45" />
+<path d="M42 32 L42 58" />
+<path d="M42 39 L58 27 L58 13" />
+<path d="M42 51 L58 63 L58 77" />
+<path d="M44 52.5 L54 55 L49 62 Z" fill="#222"/>
+<circle cx="165" cy="45" r="24"/>
+<path d="M129 45 L157 45" />
+<path d="M157 32 L157 58" />
+<path d="M157 39 L173 27 L173 13" />
+<path d="M157 51 L173 63 L173 77" />
+<path d="M173 63 L163 60.5 L168 53.5 Z" fill="#222"/>
+<path d="M58 13 L58 5" />
+<path d="M58 77 L58 85" />
+<path d="M173 13 L173 5" />
+<path d="M173 77 L173 85" />
+<text x="50" y="110" text-anchor="middle" fill="#222" stroke="none">TR−PNP형</text>
+<text x="165" y="110" text-anchor="middle" fill="#222" stroke="none">TR−NPN형</text>
+</g>
+</svg>

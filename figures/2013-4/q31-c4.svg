@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>부품 기호 4</title>
+<rect width="160" height="70" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 35 L68 35" />
+<path d="M58 12 Q84 35 58 58" />
+<path d="M82 12 V58" />
+<path d="M82 35 L150 35" />
+</g>
+</svg>

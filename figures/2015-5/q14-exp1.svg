@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 158" width="260" height="158" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>변압 → 정류 → 평활 → 정전압 회로의 구성과 각 단의 파형</title>
+<rect width="260" height="158" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 18 Q14 0 20 18 T32 18" />
+<path d="M8 18 L34 18" />
+<path d="M48 18 Q54 2 60 18 Q66 34 72 18" />
+<path d="M48 18 L74 18" />
+<path d="M88 18 Q95 2 102 18" />
+<path d="M86 18 L112 18" />
+<path d="M128 14 q8 -5 16 0 t16 0 t16 0" />
+<path d="M128 20 L180 20" />
+<path d="M218 14 L254 14" />
+<path d="M218 20 L254 20" />
+<path d="M22 28 L22 40" />
+<path d="M22 44 L18 36 L26 36 Z" fill="#222" stroke="none"/>
+<path d="M60 28 L60 40" />
+<path d="M60 44 L56 36 L64 36 Z" fill="#222" stroke="none"/>
+<path d="M100 28 L100 40" />
+<path d="M100 44 L96 36 L104 36 Z" fill="#222" stroke="none"/>
+<path d="M158 28 L158 40" />
+<path d="M158 44 L154 36 L162 36 Z" fill="#222" stroke="none"/>
+<path d="M238 28 L238 40" />
+<path d="M238 44 L234 36 L242 36 Z" fill="#222" stroke="none"/>
+<path d="M30 46 H60 V120 H30 Z" />
+<path d="M66 46 H102 V120 H66 Z" />
+<path d="M108 46 H166 V120 H108 Z" />
+<path d="M172 46 H244 V120 H172 Z" />
+<path d="M36 56 q8 4 0 8 q8 4 0 8 q8 4 0 8 q8 4 0 8 M54 56 q-8 4 0 8 q-8 4 0 8 q-8 4 0 8 q-8 4 0 8 M43 55 V89 M47 55 V89" />
+<path d="M20 56 L36 56" />
+<path d="M20 88 L36 88" />
+<path d="M54 56 L74 56" />
+<path d="M74 50 L86 56 L74 62 Z M86 50 V62" />
+<path d="M86 56 L195 56" />
+<path d="M54 88 L54 104 L213 104 L213 66" />
+<path d="M126 56 L126 72" />
+<path d="M119 72 H133 M119 78 H133" />
+<path d="M126 78 L126 104" />
+<path d="M150 56 L150 72" />
+<path d="M143 72 H157 M143 78 H157" />
+<path d="M150 78 L150 104" />
+<path d="M195 48 H233 V66 H195 Z" />
+<text x="214" y="61" text-anchor="middle" fill="#222" stroke="none" font-size="11">Reg</text>
+<path d="M233 56 L252 56" />
+<text x="45" y="136" text-anchor="middle" fill="#222" stroke="none" font-size="11">변압회로</text>
+<text x="84" y="150" text-anchor="middle" fill="#222" stroke="none" font-size="11">정류회로</text>
+<text x="137" y="136" text-anchor="middle" fill="#222" stroke="none" font-size="11">평활회로</text>
+<text x="208" y="150" text-anchor="middle" fill="#222" stroke="none" font-size="11">정전압회로</text>
+</g>
+</svg>

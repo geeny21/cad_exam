@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 90" width="110" height="90" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>단일 접합 트랜지스터 모양의 기호</title>
+<rect width="110" height="90" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="62" cy="45" r="26"/>
+<path d="M60 28 L60 62" />
+<path d="M60 34 L78 34 L78 5" />
+<path d="M60 56 L78 56 L78 85" />
+<path d="M18 45 L38 45 L60 53" />
+<path d="M60 53 L49 50 L54 43 Z" fill="#222"/>
+</g>
+</svg>

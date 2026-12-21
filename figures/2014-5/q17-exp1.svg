@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 90" width="400" height="90" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>단자, 처리, 판단, 준비 순서도 기호</title>
+<rect width="400" height="90" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="22" y="16" width="56" height="24" rx="12"/>
+<path d="M122 16 H178 V40 H122 Z" />
+<path d="M225 28 L250 13 L275 28 L250 43 Z" />
+<path d="M318 28 L330 16 H370 L382 28 L370 40 H330 Z" />
+<text x="50" y="62" text-anchor="middle" fill="#222" stroke="none" font-size="13">Terminal</text>
+<text x="50" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="13">(단자)</text>
+<text x="150" y="62" text-anchor="middle" fill="#222" stroke="none" font-size="13">Process</text>
+<text x="150" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="13">(처리)</text>
+<text x="250" y="62" text-anchor="middle" fill="#222" stroke="none" font-size="13">Decision</text>
+<text x="250" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="13">(판단)</text>
+<text x="350" y="62" text-anchor="middle" fill="#222" stroke="none" font-size="13">Preparation</text>
+<text x="350" y="80" text-anchor="middle" fill="#222" stroke="none" font-size="13">(준비)</text>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 50" width="120" height="50" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>두 전극 사이에 직사각형이 있는 기호</title>
+<rect width="120" height="50" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 25 L45 25" />
+<path d="M45 12 V38 M75 12 V38 M52 14 H68 V36 H52 Z" />
+<path d="M75 25 L110 25" />
+</g>
+</svg>

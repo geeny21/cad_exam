@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" width="220" height="120" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>병렬 콘덴서 두 쌍을 직렬 연결한 회로</title>
+<rect width="220" height="120" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="15" cy="60" r="3.5" fill="#fff"/>
+<path d="M19 60 L45 60" />
+<path d="M45 22 L45 98" />
+<path d="M45 22 H66.0 M74.0 22 H95 M66.0 12 V32 M74.0 12 V32" />
+<path d="M45 98 H66.0 M74.0 98 H95 M66.0 88 V108 M74.0 88 V108" />
+<path d="M95 22 L95 98" />
+<path d="M95 60 L120 60" />
+<path d="M120 22 L120 98" />
+<path d="M120 22 H141.0 M149.0 22 H170 M141.0 12 V32 M149.0 12 V32" />
+<path d="M120 98 H141.0 M149.0 98 H170 M141.0 88 V108 M149.0 88 V108" />
+<path d="M170 22 L170 98" />
+<path d="M170 60 L196 60" />
+<circle cx="200" cy="60" r="3.5" fill="#fff"/>
+<circle cx="45" cy="60" r="3" fill="#222" stroke="none"/>
+<circle cx="95" cy="60" r="3" fill="#222" stroke="none"/>
+<circle cx="120" cy="60" r="3" fill="#222" stroke="none"/>
+<circle cx="170" cy="60" r="3" fill="#222" stroke="none"/>
+</g>
+</svg>

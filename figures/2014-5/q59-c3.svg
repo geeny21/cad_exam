@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" width="120" height="90" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>마주보는 삼각형 두 개의 기호</title>
+<rect width="120" height="90" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 5 L40 85" />
+<path d="M80 5 L80 85" />
+<path d="M80 17 L40 31 L80 45 Z M40 45 L80 59 L40 73 Z" />
+<path d="M10 45 L40 45" />
+<path d="M80 45 L110 45" />
+</g>
+</svg>

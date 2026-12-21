@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 248" width="345" height="248" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>TR, DIAC, 제너 다이오드, FET 기호</title>
+<rect width="345" height="248" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="80" y="18" text-anchor="middle" fill="#222" stroke="none" font-size="13">트랜지스터(TR)</text>
+<text x="250" y="18" text-anchor="middle" fill="#222" stroke="none" font-size="13">다이액(DIAC)</text>
+<circle cx="80" cy="66" r="28"/>
+<path d="M40 54 L60 54 L75 76" />
+<path d="M120 54 L100 54 L85 76" />
+<path d="M65 76 L95 76" />
+<path d="M80 76 L80 104" />
+<path d="M85 76 L88 62 L97 68 Z" fill="#222"/>
+<circle cx="250" cy="34" r="3.5" fill="#fff"/>
+<path d="M250 38 L250 56" />
+<path d="M225 56 L275 56" />
+<path d="M225 76 L275 76" />
+<path d="M230 56 H250 L240 76 Z" fill="#222"/>
+<path d="M250 76 H270 L260 56 Z" fill="#222"/>
+<path d="M250 76 L250 96" />
+<circle cx="250" cy="100" r="3.5" fill="#fff"/>
+<text x="80" y="135" text-anchor="middle" fill="#222" stroke="none" font-size="13">제너 다이오드(Zener Diode)</text>
+<text x="250" y="135" text-anchor="middle" fill="#222" stroke="none" font-size="13">전기장 효과 트랜지스터(FET)</text>
+<path d="M45 190 L68 190" />
+<path d="M68 176 L90 190 L68 204 Z" fill="#222"/>
+<path d="M100 172 L90 180 V200 L80 208" />
+<path d="M90 190 L115 190" />
+<circle cx="215" cy="185" r="24"/>
+<path d="M209 170 L209 200" />
+<path d="M209 176 L225 176 L225 151" />
+<path d="M209 194 L225 194 L225 219" />
+<path d="M175 193 L209 193" />
+<path d="M209 193 L197 188 V198 Z" fill="#222"/>
+<text x="183" y="209" text-anchor="middle" fill="#222" stroke="none">G</text>
+<text x="235" y="159" text-anchor="middle" fill="#222" stroke="none">D</text>
+<text x="235" y="219" text-anchor="middle" fill="#222" stroke="none">S</text>
+<circle cx="305" cy="185" r="24"/>
+<path d="M299 170 L299 200" />
+<path d="M299 176 L315 176 L315 151" />
+<path d="M299 194 L315 194 L315 219" />
+<path d="M265 193 L299 193" />
+<path d="M281 193 L293 188 V198 Z" fill="#222"/>
+<text x="273" y="209" text-anchor="middle" fill="#222" stroke="none">G</text>
+<text x="325" y="159" text-anchor="middle" fill="#222" stroke="none">D</text>
+<text x="325" y="219" text-anchor="middle" fill="#222" stroke="none">S</text>
+<text x="215" y="238" text-anchor="middle" fill="#222" stroke="none" font-size="12">N채널 FET</text>
+<text x="305" y="238" text-anchor="middle" fill="#222" stroke="none" font-size="12">P채널 FET</text>
+</g>
+</svg>
