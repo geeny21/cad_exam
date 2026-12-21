@@ -34,8 +34,8 @@
   .sec.exam { --c: #4f46e5; --soft: #eef0ff; }
   .sec.cat { --c: #0f766e; --soft: #e2f5f2; }
   .sec.count { --c: #b45309; --soft: #fdf1df; }
-  .sec.time { --c: #be185d; --soft: #fce8f1; }
   .sec.order { --c: #0369a1; --soft: #e3f2fc; }
+  .sec.time { --c: #be185d; --soft: #fce8f1; }
   .sec-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; }
   .sec-title { font-size: 18px; font-weight: 800; color: var(--c); }   /* 본문 15px의 120% */
   .sec-info { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--c); background: var(--soft); border-radius: 20px; padding: 2px 12px; }
@@ -125,7 +125,8 @@
 "use strict";
 const DATA_DIR = "data/";
 // 자료는 load()에서 data/ 폴더를 읽어 채운다
-let DATA, CATS, EXAMS, RATIO, TITLE, STORE;
+let DATA, CATS, EXAMS, RATIO, TITLE;
+let STORE;   // 같은 주소의 다른 자격증 웹앱과 풀이 기록이 섞이지 않도록 제목을 넣는다
 const MARKS = "①②③④";
 const app = document.getElementById("app");
 
@@ -143,8 +144,7 @@ async function load() {
   const index = await readJson("index.json");
   const list = await Promise.all(index.exams.map(id => readJson(`exams/${id}.json`)));
   DATA = { index, exams: Object.fromEntries(index.exams.map((id, i) => [id, list[i]])) };
-  ({ categories: CATS, exams: EXAMS, mockExam: RATIO, title: TITLE } = index);
-  // 같은 주소의 다른 자격증 웹앱과 풀이 기록이 섞이지 않도록 제목을 넣는다
+  ({ categories: CATS, exams: EXAMS, mockExam: RATIO, title: TITLE = "기능사 필기 모의고사" } = index);
   STORE = `mock-exam:${TITLE}`;
   document.title = TITLE;
   for (const id of EXAMS)
@@ -234,6 +234,7 @@ const SYMBOLS = { ll: "≪", gg: "≫", le: "≤", ge: "≥", neq: "≠", approx
   oplus: "⊕", odot: "⊙", cdot: "·", times: "×", div: "÷", pm: "±", infty: "∞",
   rho: "ρ", eta: "η", gamma: "γ", varepsilon: "ε", Sigma: "Σ", int: "∫", therefore: "∴", propto: "∝",
   leq: "≤", geq: "≥", geqq: "≧", fallingdotseq: "≒" };
+const OPERATORS = /[≪≫≤≥≧≠≈≒←→⊕⊙·×÷±∴∝]/;   // 앞뒤를 띄우는 기호
 // 기호를 붙이지 않는 간격·괄호 명령
 const PLAIN = { ",": "\u2009", " ": " ", quad: "\u2003", left: "", right: "", "{": "{", "}": "}" };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -256,12 +257,12 @@ function math(tex) {
       if (name === "log" || name === "sin") return name;
       if (name in PLAIN) return PLAIN[name];
       if (name === "circ") return "°";
-      if (name in SYMBOLS) return " " + SYMBOLS[name] + " ";
+      if (name in SYMBOLS) return OPERATORS.test(SYMBOLS[name]) ? " " + SYMBOLS[name] + " " : SYMBOLS[name];
       return esc(name);
     }
     if (!upright && /[A-Za-z]/.test(c)) return `<i>${c}</i>`;
     if (c === "=" || c === "+") return ` ${c} `;
-    if (c === "-") return " − ";
+    if (c === "-") return i < 2 || "^_{(=".includes(tex[i - 2]) ? "−" : " − ";   // 부호는 붙여 쓴다
     if (c === " ") return upright ? " " : "";
     return esc(c);
   }
@@ -315,8 +316,7 @@ function upgrade(s) {
   delete s.cat;
   if (s.exams === undefined) s.exams = s.exam ? [s.exam] : null;
   delete s.exam;
-  if (s.order === "number") s.order = "seq";
-  if (s.order !== "seq") s.order = "random";
+  if (s.order === undefined) s.order = "random";
 }
 
 /** 회차를 연도별로 묶는다. "2012-1" → 2012년 / 1회 */
@@ -514,7 +514,7 @@ function reviewCard(id, no, answers) {
     <div class="meta"><b>${no}</b>${esc(CATS[q.category])} · ${esc(DATA.exams[q.examId].title)} ${q.no}번
       <span class="mark ${ok ? "ok" : "no"}">${ok ? "정답" : mine ? "오답" : "안 풂"}</span></div>
     <div class="stem">${render(q.stem)}</div>${choices}
-    <div class="exp"><b>해설</b>${render(q.explanation)}${notes}</div>
+    ${q.explanation || notes ? `<div class="exp"><b>해설</b>${render(q.explanation)}${notes}</div>` : ""}
   </section>`;
 }
 
