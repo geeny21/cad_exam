@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 40" width="110" height="40" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
-<title>코일 모양 기호</title>
-<rect width="110" height="40" fill="#fff"/>
-<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M5 24 L28 24" />
-<path d="M28 24 C28 6 48 6 48 24 C48 32 42 32 42 24 C42 6 64 6 64 24 C64 32 58 32 58 24 C58 6 80 6 80 24" />
-<path d="M80 24 L105 24" />
-</g>
-</svg>

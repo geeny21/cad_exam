@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
-<title>곡면으로 표현한 자동차 차체 외판</title>
-<rect width="200" height="80" fill="#fff"/>
-<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M8 55 C30 30 70 35 90 18 C125 5 165 20 192 50 L192 68 H172 C168 45 135 45 132 68 H70 C66 45 34 45 30 68 H8 Z" style="fill:#bbb"/>
-<path d="M90 20 L105 40 H150 M20 55 H60" />
-</g>
-</svg>

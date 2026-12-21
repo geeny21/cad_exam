@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 90" width="200" height="90" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
-<title>마름모 기호</title>
-<rect width="200" height="90" fill="#fff"/>
-<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M20 45 L100 10 L180 45 L100 80 Z" />
-</g>
-</svg>

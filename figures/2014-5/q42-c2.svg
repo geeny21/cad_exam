@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 50" width="120" height="50" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
-<title>직선판과 곡선판의 콘덴서 기호</title>
-<rect width="120" height="50" fill="#fff"/>
-<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M10 25 L55 25" />
-<path d="M55 10 V40 M76 10 Q60 25 76 40" />
-<path d="M68 25 L110 25" />
-</g>
-</svg>

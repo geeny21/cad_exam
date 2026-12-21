@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 80" width="150" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
-<title>두 전극 사이에 직사각형이 있는 부품 기호</title>
-<rect width="150" height="80" fill="#fff"/>
-<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M10 40 L52 40" />
-<path d="M52 22 V58 M98 22 V58 M60 10 H90 V70 H60 Z" />
-<path d="M98 40 L140 40" />
-</g>
-</svg>

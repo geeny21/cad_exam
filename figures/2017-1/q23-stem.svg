@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 60" width="130" height="60" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
-<title>마름모 모양 순서도 기호</title>
-<rect width="130" height="60" fill="#fff"/>
-<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M65 6 L118 30 L65 54 L12 30 Z" />
-</g>
-</svg>

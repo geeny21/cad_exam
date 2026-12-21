@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" width="160" height="50" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
-<title>다이오드 기호</title>
-<rect width="160" height="50" fill="#fff"/>
-<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M5 25 L65 25" />
-<path d="M65 9 L95 25 L65 41 Z M95 9 V41" />
-<path d="M95 25 L155 25" />
-</g>
-</svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 40" width="110" height="40" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
-<title>평행한 두 판 기호</title>
-<rect width="110" height="40" fill="#fff"/>
-<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M5 20 L48 20" />
-<path d="M48 8 V32 M62 8 V32" />
-<path d="M62 20 L105 20" />
-</g>
-</svg>
