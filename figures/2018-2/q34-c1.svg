@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 58" width="150" height="58" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>양쪽 두 줄로 리드가 나온 패키지(DIP)</title>
+<rect width="150" height="58" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 10 H130 V34 H20 Z" />
+<circle cx="28" cy="22" r="3"/>
+<path d="M26 34 V52" />
+<path d="M37 34 V52" />
+<path d="M48 34 V52" />
+<path d="M59 34 V52" />
+<path d="M70 34 V52" />
+<path d="M81 34 V52" />
+<path d="M92 34 V52" />
+<path d="M103 34 V52" />
+<path d="M114 34 V52" />
+<path d="M125 34 V52" />
+<path d="M32 10 L34 4" />
+<path d="M43 10 L45 4" />
+<path d="M54 10 L56 4" />
+<path d="M65 10 L67 4" />
+<path d="M76 10 L78 4" />
+<path d="M87 10 L89 4" />
+<path d="M98 10 L100 4" />
+<path d="M109 10 L111 4" />
+<path d="M120 10 L122 4" />
+</g>
+</svg>

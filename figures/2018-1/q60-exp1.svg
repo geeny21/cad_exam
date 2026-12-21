@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>연산증폭기의 회로기호</title>
+<rect width="200" height="80" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="15" cy="25" r="3.5" fill="#fff"/>
+<path d="M19 25 L70 25" />
+<circle cx="15" cy="55" r="3.5" fill="#fff"/>
+<path d="M19 55 L70 55" />
+<path d="M70 10.0 L135 40 L70 70.0 Z" />
+<text x="78" y="30.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">−</text>
+<text x="78" y="60.0" text-anchor="middle" fill="#222" stroke="none" font-size="13">+</text>
+<path d="M135 40 L170 40" />
+<circle cx="174" cy="40" r="3.5" fill="#fff"/>
+<text x="44" y="20" text-anchor="middle" fill="#222" stroke="none">1</text>
+<text x="44" y="50" text-anchor="middle" fill="#222" stroke="none">2</text>
+<text x="150" y="35" text-anchor="middle" fill="#222" stroke="none">3</text>
+</g>
+</svg>

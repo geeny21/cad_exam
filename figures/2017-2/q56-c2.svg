@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 54" width="140" height="54" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>A 입력 게이트 기호 2</title>
+<rect width="140" height="54" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text x="12" y="32" text-anchor="middle" fill="#222" stroke="none" font-size="13">A</text>
+<path d="M22 27 L48 27" />
+<path d="M48 8.0 L88 27 L48 46.0 Z" />
+<circle cx="92" cy="27" r="4" fill="#fff"/>
+<path d="M96 27 L115 27" />
+<text x="126" y="31" text-anchor="middle" fill="#222" stroke="none" font-size="13">Y</text>
+</g>
+</svg>

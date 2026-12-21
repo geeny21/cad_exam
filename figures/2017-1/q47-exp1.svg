@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 165" width="250" height="165" font-family="'Times New Roman', 'Malgun Gothic', serif" font-size="16" role="img">
+<title>50,50에서 반시계 방향으로 그린 직사각형 외곽선</title>
+<rect width="250" height="165" fill="#fff"/>
+<g stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M45 40 H205 V135 H45 Z" />
+<circle cx="45" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="205" cy="40" r="3" fill="#222" stroke="none"/>
+<circle cx="45" cy="135" r="3" fill="#222" stroke="none"/>
+<circle cx="205" cy="135" r="3" fill="#222" stroke="none"/>
+<text x="55" y="24" text-anchor="middle" fill="#222" stroke="none" font-size="12">(마) 50, 150</text>
+<text x="198" y="24" text-anchor="middle" fill="#222" stroke="none" font-size="12">(라) 150, 150</text>
+<text x="55" y="156" text-anchor="middle" fill="#222" stroke="none" font-size="12">(나) 50, 50</text>
+<text x="198" y="156" text-anchor="middle" fill="#222" stroke="none" font-size="12">(다) 150, 50</text>
+<path d="M140 20 L115 20" />
+<path d="M110 20 L118 16 L118 24 Z" fill="#222" stroke="none"/>
+<path d="M115 152 L140 152" />
+<path d="M145 152 L137 148 L137 156 Z" fill="#222" stroke="none"/>
+<path d="M30 70 L30 100" />
+<path d="M30 105 L26 97 L34 97 Z" fill="#222" stroke="none"/>
+<path d="M220 105 L220 75" />
+<path d="M220 70 L216 78 L224 78 Z" fill="#222" stroke="none"/>
+</g>
+</svg>
